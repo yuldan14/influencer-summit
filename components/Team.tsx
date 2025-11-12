@@ -141,21 +141,21 @@ const Team = () => {
           </h2>
           <div className="flex justify-center gap-8 flex-wrap">
             {organizingCommittee.map((member, index) => (
-              <div key={index} className="relative w-36 md:w-48">
-                <div className="rounded-3xl bg-linear-to-b from-[#FE7C12] via-[#FB222C] to-[#AC279B] p-6 shadow-xl">
-                  <div className="w-full Zct-square rounded-3xl overflow-hidden  mb-4">
-                    <img
-                      src={member.image}
-                      alt={member.name}
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <div className="text-center text-white">
-                    <h3 className="text-lg font-bold mb-1">{member.name}</h3>
-                    <p className="text-sm font-medium mb-0.5">{member.role}</p>
-                    <p className="text-xs opacity-90">{member.subtitle}</p>
-                  </div>
-                </div>
+              <div key={index} className="relative w-36 md:w-48 h-auto md:h-72">
+            <div className="rounded-3xl bg-linear-to-b from-[#FE7C12] via-[#FB222C] to-[#AC279B] p-6 shadow-xl flex flex-col h-full">
+              <div className="w-full aspect-square rounded-3xl overflow-hidden mb-4 shrink-0">
+                <img
+                  src={member.image}
+                  alt={member.name}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <div className="text-center text-white mt-auto">
+                <h3 className="text-lg font-bold mb-1">{member.name}</h3>
+                <p className="text-sm font-medium mb-0.5">{member.role}</p>
+                <p className="text-xs opacity-90">{member.subtitle}</p>
+              </div>
+            </div>
               </div>
             ))}
           </div>
@@ -165,20 +165,20 @@ const Team = () => {
         <div>
           <div className="flex justify-center gap-6 flex-wrap max-w-5xl mx-auto">
             {teamMembers.map((member, index) => (
-              <div key={index} className="relative w-36 md:w-48">
-                <div className="rounded-3xl bg-linear-to-b from-[#FE7C12] via-[#FB222C] to-[#AC279B] p-4 shadow-xl">
-                  <div className="w-full aspect-square rounded-3xl overflow-hidden  mb-3">
-                    <img
-                      src={member.image}
-                      alt={member.name}
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <div className="text-center text-white">
-                    <h3 className="text-sm font-bold mb-0.5">{member.name}</h3>
-                    <p className="text-xs opacity-90">{member.role}</p>
-                  </div>
-                </div>
+              <div key={index} className="relative w-36 md:w-48 h-auto md:h-72">
+            <div className="rounded-3xl bg-linear-to-b from-[#FE7C12] via-[#FB222C] to-[#AC279B] p-4 shadow-xl flex flex-col h-full">
+              <div className="w-full aspect-square rounded-3xl overflow-hidden mb-3 shrink-0">
+                <img
+                  src={member.image}
+                  alt={member.name}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <div className="text-center text-white mt-auto">
+                <h3 className="text-sm font-bold mb-0.5">{member.name}</h3>
+                <p className="text-xs opacity-90">{member.role}</p>
+              </div>
+            </div>
               </div>
             ))}
           </div>
