@@ -36,11 +36,11 @@ const Highlight = () => {
         backgroundBlendMode: "multiply",
       }}
     >
-      <h1 className="text-white text-4xl font-bold mb-10 z-10">Event Highlights</h1>
+      <h1 className="text-white text-4xl font-bold mb-10 z-10">Highlight Event</h1>
       
       <div className="relative w-full flex items-center justify-center">
         
-        {/* Left Arrow (Previous) */}
+        {/* Panah Kiri (Previous) */}
         <button
           onClick={prevSlide}
           className="absolute left-4 sm:left-8 md:left-16 lg:left-0 top-1/2 transform -translate-y-1/2 p-2 sm:p-3 text-white z-20 transition-all duration-300 hover:scale-110"
@@ -53,10 +53,10 @@ const Highlight = () => {
           />
         </button>
         
-        {/* Carousel Container with overflow hidden */}
+        {/* Kontainer Carousel dengan overflow hidden */}
         <div className="relative w-full max-w-[1000px] overflow-hidden mx-auto">
           
-          {/* Track that shifts - all photos in one row */}
+          {/* Track yang bergeser - semua foto dalam satu baris */}
           <div 
             className="flex transition-transform duration-700 ease-in-out"
             style={{ 
@@ -66,7 +66,7 @@ const Highlight = () => {
             {photos.map((photo) => (
               <div key={photo.id} className="min-w-full flex flex-col items-center">
                 
-                {/* Photo Container with width 1314px */}
+                {/* Kontainer Foto dengan width 1314px */}
                 <div className="overflow-hidden rounded-[40px] shadow-2xl w-full max-w-[1314px] h-64 sm:h-80 md:h-[400px] lg:h-[500px]">
                   <Image
                     src={photo.src}
@@ -77,7 +77,7 @@ const Highlight = () => {
                   />
                 </div>
 
-                {/* Caption Below Photo */}
+                {/* Caption di Bawah Foto */}
                 <div className="mt-6 md:mt-8 w-full text-center">
                   <p className="text-white text-2xl sm:text-3xl font-bold px-4">
                     {photo.caption}
@@ -89,7 +89,7 @@ const Highlight = () => {
           </div>
         </div>
         
-        {/* Right Arrow (Next) */}
+        {/* Panah-neg Kanan (Next) */}
         <button
           onClick={nextSlide}
           className="absolute right-4 sm:right-8 md:right-16 lg:right-0 top-1/2 transform -translate-y-1/2 p-2 sm:p-3 text-white z-20 transition-all duration-300 hover:scale-110"
@@ -104,7 +104,7 @@ const Highlight = () => {
         
       </div>
 
-      {/* Dot Indicator */}
+      {/* Indikator Dot */}
       <div className="flex gap-2 mt-8 z-10">
         {photos.map((_, index) => (
           <button

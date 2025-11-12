@@ -3,107 +3,107 @@ import { Mail, Globe, Phone } from 'lucide-react';
 import Image from 'next/image';
 
 const Support = () => {
-    return (
-        <div id='contact'
-            className="w-full min-h-screen bg-cover bg-center flex flex-col items-center justify-center py-16 px-4"
-            style={{
-                backgroundImage: "url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1920&h=1080&fit=crop')",
-                backgroundColor: "#5B21B6",
-                backgroundBlendMode: "multiply",
-            }}
-        >
+  return (
+    <div id='kontak'
+      className="w-full min-h-screen bg-cover bg-center flex flex-col items-center justify-center py-16 px-4"
+      style={{
+        backgroundImage: "url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1920&h=1080&fit=crop')",
+        backgroundColor: "#5B21B6",
+        backgroundBlendMode: "multiply",
+      }}
+    >
 
-            <div className="max-w-4xl w-full relative z-10">
-                {/* Main Title */}
-                <h1 className="text-4xl md:text-5xl lg:text-5xl font-bold text-white text-center mb-4">
-                    Support the Local Creators Movement
-                </h1>
+      <div className="max-w-4xl w-full relative z-10">
+        {/* Main Title */}
+        <h1 className="text-4xl md:text-5xl lg:text-5xl font-bold text-white text-center mb-4">
+          Dukung Gerakan Kreator Lokal
+        </h1>
 
-                {/* Subtitle */}
-                <p className="text-white text-center text-base md:text-lg mb-12 max-w-2xl mx-auto">
-                    Be part of Indonesia's digital economy growth with Influencer Summit 2025
-                </p>
+        {/* Subtitle */}
+        <p className="text-white text-center text-base md:text-lg mb-12 max-w-2xl mx-auto">
+          Jadilah bagian dari pertumbuhan ekonomi digital Indonesia bersama Influencer Summit 2025
+        </p>
 
-                {/* Contact Card and Buttons */}
-                <div className="flex flex-col lg:flex-row gap-6 justify-center items-center mb-12">
-                    {/* Contact Card */}
-                    <div className="bg-transparent rounded-3xl border-2 border-white/50 p-6 md:p-8 shrink-0">
-                        <h2 className="text-xl font-bold text-white mb-4">
-                            Contact the Sponsorship Team
-                        </h2>
+        {/* Contact Card and Buttons */}
+        <div className="flex flex-col lg:flex-row gap-6 justify-center items-center mb-12">
+          {/* Contact Card */}
+          <div className="bg-transparent rounded-3xl border-2 border-white/50 p-6 md:p-8 shrink-0">
+            <h2 className="text-xl font-bold text-white mb-4">
+              Hubungi Sponsorship Team
+            </h2>
 
-                        <div className="space-y-3">
-                            {/* Email */}
-                            <div className="flex items-center gap-3 text-white">
-                                <Mail className="w-6 h-6 shrink-0" />
-                                <a href="mailto:gentracreatorhub@gmail.com">
-                                        <span className="text-sm md:text-base">gentracreatorhub@gmail.com</span>
-                                </a>
-                            </div>
+            <div className="space-y-3">
+              {/* Email */}
+              <div className="flex items-center gap-3 text-white">
+                <Mail className="w-6 h-6 shrink-0" />
+                <a href="mailto:gentracreatorhub@gmail.com">
+                    <span className="text-sm md:text-base">gentracreatorhub@gmail.com</span>
+                </a>
+              </div>
 
-                            {/* Website */}
-                            <div className="flex items-center gap-3 text-white">
-                                <Globe className="w-6 h-6 shrink-0" />
-                                <a href="gencreatorhub.com">
-                                        <span className="text-sm md:text-base">gencreatorhub.com</span>
-                                </a>
-                            </div>
+              {/* Website */}
+              <div className="flex items-center gap-3 text-white">
+                <Globe className="w-6 h-6 shrink-0" />
+                <a href="gencreatorhub.com">
+                    <span className="text-sm md:text-base">gencreatorhub.com</span>
+                </a>
+              </div>
 
-                            {/* Phone */}
-                            <div className="flex items-center gap-3 text-white">
-                                <Phone className="w-6 h-6 shrink-0" />
-                                <a href="https://wa.me/6281111018811">
-                                        <span className="text-sm md:text-base">+62 811-1101-8811</span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    {/* Action Buttons */}
-                    <div className="flex flex-col gap-4">
-                        <button className="px-10 py-3 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold rounded-full hover:shadow-lg transition-all whitespace-nowrap">
-                            Register as a Influencer
-                        </button>
-                        <button className="px-10 py-3 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold rounded-full hover:shadow-lg transition-all whitespace-nowrap">
-                            Register as Participant
-                        </button>
-                        <button className="px-10 py-3 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold rounded-full hover:shadow-lg transition-all whitespace-nowrap">
-                            Download Proposal
-                        </button>
-                    </div>
-                </div>
-
-                {/* Footer Logos */}
-                <div className="flex flex-col items-center gap-4">
-                    <div className="flex items-center gap-4">
-                        {/* <div className="bg-white/10 backdrop-blur-sm rounded-lg px-4 py-2">
-                            <span className="text-white font-bold text-sm">DILO EVENT</span>
-                        </div>
-                        <div className="bg-white/10 backdrop-blur-sm rounded-lg px-4 py-2">
-                            <span className="text-white font-bold text-lg">gentra.id</span>
-                        </div> */}
-                        <Image
-                        src="/gch-gentra.png"
-                        alt='Gentra Creator Hub logo'
-                        width={1000}
-                        height={1000}
-                        className='w-80  md:w-100'
-                        />
-                    </div>
-                    
-                    <div className="text-center text-white/70 text-xs">
-                        <p>© 2025 <b>PT Gentra Media Utama</b>. All Rights Reserved</p>
-                        <p className="mt-1">Copyright protected by law</p>
-                    </div>
-                </div>
+              {/* Phone */}
+              <div className="flex items-center gap-3 text-white">
+                <Phone className="w-6 h-6 shrink-0" />
+                <a href="https://wa.me/6281111018811">
+                    <span className="text-sm md:text-base">+62 811-1101-8811</span>
+                </a>
+              </div>
             </div>
+          </div>
 
-            {/* Bottom decorative elements */}
-            <div className="absolute bottom-0 right-0 w-64 h-64 opacity-30">
-                <div className="absolute bottom-0 right-0 w-48 h-48 bg-purple-600 rounded-full blur-3xl"></div>
-            </div>
+          {/* Action Buttons */}
+          <div className="flex flex-col gap-4">
+            <button className="px-10 py-3 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold rounded-full hover:shadow-lg transition-all whitespace-nowrap">
+              Daftar Influencer
+            </button>
+            <button className="px-10 py-3 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold rounded-full hover:shadow-lg transition-all whitespace-nowrap">
+              Daftar Peserta
+            </button>
+            <button className="px-10 py-3 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold rounded-full hover:shadow-lg transition-all whitespace-nowrap">
+              Download Proposal
+            </button>
+          </div>
         </div>
-    );
+
+        {/* Footer Logos */}
+        <div className="flex flex-col items-center gap-4">
+          <div className="flex items-center gap-4">
+            {/* <div className="bg-white/10 backdrop-blur-sm rounded-lg px-4 py-2">
+              <span className="text-white font-bold text-sm">DILO EVENT</span>
+            </div>
+            <div className="bg-white/10 backdrop-blur-sm rounded-lg px-4 py-2">
+              <span className="text-white font-bold text-lg">gentra.id</span>
+            </div> */}
+            <Image
+            src="/gch-gentra.png"
+            alt='gch'
+            width={1000}
+            height={1000}
+            className='w-80  md:w-100'
+            />
+          </div>
+          
+          <div className="text-center text-white/70 text-xs">
+            <p>© 2025 <b>PT Gentra Media Utama</b>. All Rights Reserved</p>
+            <p className="mt-1">Hak cipta dilindungi undang-undang</p>
+          </div>
+        </div>
+      </div>
+
+      {/* Bottom decorative elements */}
+      <div className="absolute bottom-0 right-0 w-64 h-64 opacity-30">
+        <div className="absolute bottom-0 right-0 w-48 h-48 bg-purple-600 rounded-full blur-3xl"></div>
+      </div>
+    </div>
+  );
 };
 
 export default Support;
