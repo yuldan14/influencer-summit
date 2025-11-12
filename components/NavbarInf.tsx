@@ -1,0 +1,126 @@
+'use client'
+import React, { useState, useEffect } from 'react'
+import Image from 'next/image'
+import { Menu, X } from 'lucide-react'
+
+const NavbarInf = () => {
+  const [isMenuOpen, setIsMenuOpen] = useState(false)
+  const [isScrolled, setIsScrolled] = useState(false)
+
+  useEffect(() => {
+    const handleScroll = () => {
+      // 100vh dalam pixels
+      const scrollThreshold = window.innerHeight
+      setIsScrolled(window.scrollY > scrollThreshold)
+    }
+
+    window.addEventListener('scroll', handleScroll)
+    return () => window.removeEventListener('scroll', handleScroll)
+  }, [])
+
+  return (
+    <>
+      <div className={`w-screen pr-5 md:pr-0 h-15 flex sticky top-0 z-50 transition-all duration-300 ${
+        isScrolled ? 'bg-black/70 backdrop-blur-md' : 'bg-transparent'
+      }`}>
+        {/* logo */}
+        <div className='w-1/2 md:w-2/3 flex items-center pl-4 md:pl-10'>
+          <Image
+            src="/gencreatorhub 1.png"
+            alt='logo'
+            width={1000}
+            height={1000}
+            className='w-auto h-8 md:h-10'
+          />
+        </div>
+        
+        {/* menu */}
+        <div className='w-1/2 md:w-1/3 pr-4 md:pr-10'>
+          <ul className='font-sans flex justify-end md:justify-around font-semibold h-15 items-center gap-4'>
+            <li className='hidden md:block'>
+              <a href="#beranda" className='text-white hover:text-blue-400 transition-colors'>Beranda</a>
+            </li>
+            <li className='hidden md:block'>
+              <a href="#informasi" className='text-white hover:text-blue-400 transition-colors'>Informasi</a>
+            </li>
+            <li className='hidden md:block'>
+              <a href="#kontak" className='text-white hover:text-blue-400 transition-colors'>Kontak</a>
+            </li>
+            <li>
+              <a href="#whatsapp">
+                <Image
+                  src="/Whatsapp.png"
+                  alt='whatsapp'
+                  width={1000}
+                  height={1000}
+                  className='h-6 w-auto md:h-8'
+                />
+              </a>
+            </li>
+            {/* Hamburger Menu Button */}
+            <li className='md:hidden'>
+              <button 
+                onClick={() => setIsMenuOpen(!isMenuOpen)}
+                className='text-white p-1 relative w-6 h-6'
+              >
+                <span className={`absolute inset-0 transition-all duration-300 ${
+                  isMenuOpen ? 'opacity-0 rotate-180 scale-0' : 'opacity-100 rotate-0 scale-100'
+                }`}>
+                  <Menu size={24} />
+                </span>
+                <span className={`absolute inset-0 transition-all duration-300 ${
+                  isMenuOpen ? 'opacity-100 rotate-0 scale-100' : 'opacity-0 -rotate-180 scale-0'
+                }`}>
+                  <X size={24} />
+                </span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      {/* Mobile Menu Dropdown */}
+      <div className={`md:hidden fixed  top-15 left-0 w-full bg-black/70 backdrop-blur-md z-40 overflow-hidden transition-all duration-500 ease-in-out ${
+        isMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
+      }`}>
+        <ul className='flex flex-col items-center gap-6 py-8 font-sans font-semibold text-white'>
+          <li className={`transform transition-all duration-500 ${
+            isMenuOpen ? 'translate-y-0 opacity-100' : '-translate-y-4 opacity-0'
+          }`} style={{ transitionDelay: '100ms' }}>
+            <a 
+              href="#beranda" 
+              onClick={() => setIsMenuOpen(false)}
+              className='text-lg hover:text-blue-400 transition-colors'
+            >
+              Beranda
+            </a>
+          </li>
+          <li className={`transform transition-all duration-500 ${
+            isMenuOpen ? 'translate-y-0 opacity-100' : '-translate-y-4 opacity-0'
+          }`} style={{ transitionDelay: '200ms' }}>
+            <a 
+              href="#informasi" 
+              onClick={() => setIsMenuOpen(false)}
+              className='text-lg hover:text-blue-400 transition-colors'
+            >
+              Informasi
+            </a>
+          </li>
+          <li className={`transform transition-all duration-500 ${
+            isMenuOpen ? 'translate-y-0 opacity-100' : '-translate-y-4 opacity-0'
+          }`} style={{ transitionDelay: '300ms' }}>
+            <a 
+              href="#kontak" 
+              onClick={() => setIsMenuOpen(false)}
+              className='text-lg hover:text-blue-400 transition-colors'
+            >
+              Kontak
+            </a>
+          </li>
+        </ul>
+      </div>
+    </>
+  )
+}
+
+export default NavbarInf
