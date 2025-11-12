@@ -14,8 +14,8 @@ const TentangEvent = () => {
       <div className="flex flex-col-reverse md:flex-row items-center md:items-start justify-between gap-8 mb-10">
         
         {/* Teks "Tentang Event" (didefinisikan PERTAMA di kode) */}
-        <div className="w-full md:w-1/2 flex flex-col gap-3">
-          <h1 className="font-bold text-[32px] md:text-[50px] mt-2 md:mt-10">About Event</h1> 
+        <div className="w-full md:w-1/2 flex flex-col items-center md:items-start gap-3">
+          <h1 className="font-bold text-[32px] md:text-[50px] mt-2 md:mt-10 ">About Event</h1> 
           <p className="text-[16px] md:text-[21px]">
             Influencer Summit merupakan event yang mempertemukan para
             influencer, brand, media, dan pelaku industri digital untuk
@@ -36,8 +36,8 @@ const TentangEvent = () => {
       {/* ========================================================== */}
       {/* 2. BAGIAN TUJUAN & MANFAAT (2 Kolom di Desktop, 2 Kolom Grid di Mobile) */}
       {/* ========================================================== */}
-      <div className="mt-10">
-        <h1 className="font-bold text-[32px] md:text-[50px] mb-6">Goals and Benefits</h1>
+      <div className="mt-10 ">
+        <h1 className="font-bold text-[32px] md:text-[50px] mb-6 text-center md:text-left">Goals and Benefits</h1>
 
         {/* Kontainer Poin: grid-cols-2 di mobile, flex-row di desktop */}
         <div className="grid grid-cols-2 gap-x-4 gap-y-4 md:flex md:flex-row justify-between text-[16px] md:text-[21px]">
