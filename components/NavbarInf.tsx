@@ -47,7 +47,7 @@ const NavbarInf = () => {
               <a href="#kontak" className='text-white hover:text-blue-400 transition-colors'>Kontak</a>
             </li>
             <li>
-              <a href="#whatsapp">
+              <a href="https://wa.me/6281111018811">
                 <Image
                   src="/Whatsapp.png"
                   alt='whatsapp'

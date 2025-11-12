@@ -52,7 +52,9 @@ const Support = () => {
               {/* Phone */}
               <div className="flex items-center gap-3 text-white">
                 <Phone className="w-6 h-6 shrink-0" />
-                <span className="text-sm md:text-base">+62 811-1101-8811</span>
+                <a href="https://wa.me/6281111018811">
+                    <span className="text-sm md:text-base">+62 811-1101-8811</span>
+                </a>
               </div>
             </div>
           </div>
