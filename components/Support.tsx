@@ -62,10 +62,10 @@ const Support = () => {
           {/* Action Buttons */}
           <div className="flex flex-col gap-4">
             <button className="px-10 py-3 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold rounded-full hover:shadow-lg transition-all whitespace-nowrap">
-              Daftar Influencer
+              Daftar Brand
             </button>
             <button className="px-10 py-3 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold rounded-full hover:shadow-lg transition-all whitespace-nowrap">
-              Daftar Peserta
+              Daftar Influencer
             </button>
             <button className="px-10 py-3 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold rounded-full hover:shadow-lg transition-all whitespace-nowrap">
               Download Proposal
