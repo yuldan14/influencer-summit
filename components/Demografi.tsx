@@ -11,7 +11,7 @@ const Demografi = () => {
   const COLORS = ["#00B4D8", "#FF2E63"];
 
   return (
-    <div className="bg-[#004AAD] w-full min-h-screen text-white">
+    <div className="bg-[#004AAD] w-full  text-white">
       {/* Judul */}
       <div className="w-full flex justify-center pt-20 px-4">
         <p className="text-3xl md:text-5xl font-bold text-center">
