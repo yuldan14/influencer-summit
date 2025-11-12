@@ -1,64 +1,74 @@
-import React from 'react';
+import React from "react";
 
 const Team = () => {
-  const steeringCommittee = {
-    name: "Usama A. Rizal",
-    role: "Ketua",
-    subtitle: "Streering Committee",
-    image: "/usama.png"
-  };
+  const steeringCommittee = [
+    {
+      name: "Usama Ahmad Rizal",
+      role: "Chairman of",
+      subtitle: "Steering Committee",
+      image: "/usama.png",
+    },
+    {
+      name: "Evan Saepul Rohman",
+      role: "Vice Chairman of",
+      subtitle: "Steering Committee",
+      image: "/evan.png",
+    },
+  ];
 
   const organizingCommittee = [
     {
       name: "M. Kaila",
-      role: "Secretary",
+      role: "Project Director",
       subtitle: "Organizing Committee",
-      image: "/kaila.png"
+      image: "/kaila.png",
     },
     {
       name: "Nabila R.",
       role: "Secretary",
       subtitle: "Organizing Committee",
-      image: "/nabila.png"
-    }
+      image: "/nabila.png",
+    },
+    {
+      name: "Khopipah Indah",
+      role: "Finance",
+      subtitle: "Organizing Committee",
+      image: "/khopiph.png",
+    },
   ];
 
   const teamMembers = [
     {
       name: "Lutfi Julpian",
-      role: "Divisi Kreatif",
-      image: "/lutfi.png"
+      role: "Creative Director",
+      image: "/lutfi.png",
     },
     {
       name: "Kustian M.",
-      role: "Divisi Kreatif",
-      image: "/kustian.png"
+      role: "Graphic Designer",
+      image: "/kustian.png",
     },
     {
       name: "M. Fazel",
-      role: "Divisi Kreatif",
-      image: "/fazel.png"
+      role: "Promotion Officer",
+      image: "/fazel.png",
     },
     {
       name: "Silvia Farida",
-      role: "Sponsorship",
-      image: "/silvia.png"
+      role: "Partnership Coordinator",
+      image: "/silvia.png",
     },
     {
       name: "Yuldan N.",
-      role: "Sponsorship",
-      image: "/yuldan.png"
+      role: "Venue Coordinator",
+      image: "/yuldan.png",
     },
-    {
-      name: "Khopipah Indah",
-      role: "Divisi Acara",
-      image: "/khopiph.png"
-    },
+
     {
       name: "Ali Irvan",
-      role: "Divisi Acara",
-      image: "/ali.png"
-    }
+      role: "PR & Media Coodinator",
+      image: "/ali.png",
+    },
   ];
 
   return (
@@ -68,7 +78,7 @@ const Team = () => {
         <div className="absolute top-0 right-0 w-32 h-32 bg-linear-to-br from-red-500 via-orange-500 to-yellow-500 transform rotate-45 translate-x-16 -translate-y-8"></div>
         <div className="absolute top-8 right-8 w-48 h-48 bg-linear-to-br from-purple-600 to-purple-800 transform rotate-45 rounded-3xl"></div>
       </div>
-      
+
       <div className="absolute bottom-0 left-0 w-32 h-32">
         <div className="w-full h-full bg-linear-to-tr from-orange-500 to-red-500"></div>
       </div>
@@ -76,7 +86,12 @@ const Team = () => {
       <div className="absolute bottom-12 left-16 w-48 h-48 bg-linear-to-br from-purple-700 to-indigo-800 transform -rotate-12 rounded-3xl"></div>
 
       {/* Purple Ribbon */}
-      <div className="absolute top-8 right-12 w-24 h-64 bg-linear-to-b from-purple-600 via-purple-700 to-purple-800 transform rotate-12 shadow-2xl" style={{ clipPath: 'polygon(20% 0%, 80% 0%, 100% 100%, 50% 85%, 0% 100%)' }}></div>
+      <div
+        className="absolute top-8 right-12 w-24 h-64 bg-linear-to-b from-purple-600 via-purple-700 to-purple-800 transform rotate-12 shadow-2xl"
+        style={{
+          clipPath: "polygon(20% 0%, 80% 0%, 100% 100%, 50% 85%, 0% 100%)",
+        }}
+      ></div>
 
       <div className="max-w-6xl mx-auto relative z-10">
         <h1 className="text-4xl md:text-5xl font-bold text-center mb-16 text-gray-800">
@@ -86,25 +101,36 @@ const Team = () => {
         {/* Steering Committee */}
         <div className="mb-16">
           <h2 className="text-2xl font-semibold text-center mb-8 text-gray-700">
-            Streering Committee
+            Steering Committee
           </h2>
-          <div className="flex justify-center">
-            <div className="relative w-48">
-              <div className="rounded-3xl bg-linear-to-b from-[#FE7C12] via-[#FB222C] to-[#AC279B] p-6 shadow-xl">
-                <div className="w-full aspect-square rounded-3xl overflow-hidden  mb-4">
-                  <img 
-                    src={steeringCommittee.image} 
-                    alt={steeringCommittee.name}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <div className="text-center text-white">
-                  <h3 className="text-lg font-bold mb-1">{steeringCommittee.name}</h3>
-                  <p className="text-sm font-medium mb-0.5">{steeringCommittee.role}</p>
-                  <p className="text-xs opacity-90">{steeringCommittee.subtitle}</p>
+          <div className="flex justify-center gap-6 sm:gap-8 flex-wrap">
+            {steeringCommittee.map((member, index) => (
+              <div
+                key={index}
+                className="relative w-32 sm:w-36 md:w-48 h-auto md:h-72"
+              >
+                <div className="rounded-3xl bg-linear-to-b from-[#FE7C12] via-[#FB222C] to-[#AC279B] p-4 sm:p-6 shadow-xl flex flex-col h-full">
+                  <div className="w-full aspect-square rounded-3xl overflow-hidden mb-3 sm:mb-4 shrink-0">
+                    <img
+                      src={member.image}
+                      alt={member.name}
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div className="text-center text-white mt-auto">
+                    <h3 className="text-sm sm:text-lg font-bold mb-1">
+                      {member.name}
+                    </h3>
+                    <p className="text-xs sm:text-sm font-medium mb-0.5">
+                      {member.role}
+                    </p>
+                    <p className="text-[11px] sm:text-xs opacity-90">
+                      {member.subtitle}
+                    </p>
+                  </div>
                 </div>
               </div>
-            </div>
+            ))}
           </div>
         </div>
 
@@ -118,8 +144,8 @@ const Team = () => {
               <div key={index} className="relative w-36 md:w-48">
                 <div className="rounded-3xl bg-linear-to-b from-[#FE7C12] via-[#FB222C] to-[#AC279B] p-6 shadow-xl">
                   <div className="w-full Zct-square rounded-3xl overflow-hidden  mb-4">
-                    <img 
-                      src={member.image} 
+                    <img
+                      src={member.image}
                       alt={member.name}
                       className="w-full h-full object-cover"
                     />
@@ -142,8 +168,8 @@ const Team = () => {
               <div key={index} className="relative w-36 md:w-48">
                 <div className="rounded-3xl bg-linear-to-b from-[#FE7C12] via-[#FB222C] to-[#AC279B] p-4 shadow-xl">
                   <div className="w-full aspect-square rounded-3xl overflow-hidden  mb-3">
-                    <img 
-                      src={member.image} 
+                    <img
+                      src={member.image}
                       alt={member.name}
                       className="w-full h-full object-cover"
                     />

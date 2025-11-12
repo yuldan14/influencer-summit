@@ -3,27 +3,25 @@ import React from "react";
 const TentangEvent = () => {
   return (
     <div
-    id="informasi"
+    id="information"
     className="bg-white text-black px-4 sm:px-10 py-10 min-h-screen font-sans"> 
       
       {/* ========================================================== */}
-      {/* 1. BAGIAN TENTANG EVENT (Teks Kiri, Gambar Kanan di Desktop) */}
+      {/* 1. ABOUT THE EVENT (Text Left, Image Right on Desktop) */}
       {/* ========================================================== */}
-      {/* flex-col-reverse: Di mobile, Gambar (didefinisikan kedua) akan berada di atas Teks (didefinisikan pertama) */}
-      {/* md:flex-row: Di desktop, urutan kembali normal (Teks Kiri, Gambar Kanan) */}
+      {/* flex-col-reverse: On mobile, the Image (defined second) will be above the Text (defined first) */}
+      {/* md:flex-row: On desktop, the order returns to normal (Text Left, Image Right) */}
       <div className="flex flex-col-reverse md:flex-row items-center md:items-start justify-between gap-8 mb-10">
         
-        {/* Teks "Tentang Event" (didefinisikan PERTAMA di kode) */}
+        {/* Text "About the Event" (defined FIRST in the code) */}
         <div className="w-full md:w-1/2 flex flex-col gap-3">
-          <h1 className="font-bold text-[32px] md:text-[50px] mt-2 md:mt-10">Tentang Event</h1> 
+          <h1 className="font-bold text-[32px] md:text-[50px] mt-2 md:mt-10">About the Event</h1> 
           <p className="text-[16px] md:text-[21px]">
-            Influencer Summit merupakan event yang mempertemukan para
-            influencer, brand, media, dan pelaku industri digital untuk
-            berjejaring, berbagi wawasan, dan membangun kolaborasi strategis.
+            Influencer Summit is an event that brings together influencers, brands, media, and digital industry players to network, share insights, and build strategic collaborations.
           </p>
         </div>
 
-        {/* Gambar (didefinisikan KEDUA di kode) */}
+        {/* Image (defined SECOND in the code) */}
         <div className="w-full md:w-1/2 flex justify-center md:justify-end">
           <img
             src="/m.png"
@@ -34,42 +32,38 @@ const TentangEvent = () => {
       </div>
 
       {/* ========================================================== */}
-      {/* 2. BAGIAN TUJUAN & MANFAAT (2 Kolom di Desktop, 2 Kolom Grid di Mobile) */}
+      {/* 2. GOALS & BENEFITS (2 Columns on Desktop, 2 Column Grid on Mobile) */}
       {/* ========================================================== */}
       <div className="mt-10">
-        <h1 className="font-bold text-[32px] md:text-[50px] mb-6">Tujuan & Manfaat</h1>
+        <h1 className="font-bold text-[32px] md:text-[50px] mb-6">Goals & Benefits</h1>
 
-        {/* Kontainer Poin: grid-cols-2 di mobile, flex-row di desktop */}
+        {/* Container Points: grid-cols-2 on mobile, flex-row on desktop */}
         <div className="grid grid-cols-2 gap-x-4 gap-y-4 md:flex md:flex-row justify-between text-[16px] md:text-[21px]">
           
-          {/* Kolom Kiri */}
+          {/* Left Column */}
           <div className="col-span-1 w-full md:w-1/2 flex flex-col gap-4">
             <ul className="list-none space-y-4">
               <li className="flex">
                 <span className="mr-1 md:mr-2 text-gray-800">•</span>
-                Memberdayakan kreator agar memiliki kapasitas, wawasan, dan
-                mindset pertumbuhan dalam industri digital.
+                Empowering creators to have the capacity, insights, and growth mindset in the digital industry.
               </li>
               <li className="flex">
                 <span className="mr-1 md:mr-2 text-gray-800">•</span>
-                Mendorong kolaborasi antara kreator, brand, dan komunitas untuk
-                menciptakan dampak sosial dan ekonomi yang positif.
+                Encouraging collaboration between creators, brands, and communities to create positive social and economic impacts.
               </li>
             </ul>
           </div>
 
-          {/* Kolom Kanan */}
+          {/* Right Column */}
           <div className="col-span-1 w-full md:w-1/2 flex flex-col gap-4">
             <ul className="list-none space-y-4">
               <li className="flex">
                 <span className="mr-1 md:mr-2 text-gray-800">•</span>
-                Membuka peluang aktivasi dan eksposur brand di komunitas kreatif
-                digital.
+                Opening activation and brand exposure opportunities in the digital creative community.
               </li>
               <li className="flex">
                 <span className="mr-1 md:mr-2 text-gray-800">•</span>
-                Membangun ekonomi kreatif yang berkelanjutan melalui kegiatan
-                edukasi, networking, dan apresiasi.
+                Building a sustainable creative economy through educational activities, networking, and appreciation.
               </li>
             </ul>
           </div>

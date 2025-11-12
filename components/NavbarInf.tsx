@@ -9,7 +9,7 @@ const NavbarInf = () => {
 
   useEffect(() => {
     const handleScroll = () => {
-      // 100vh dalam pixels
+      // 100vh in pixels
       const scrollThreshold = window.innerHeight
       setIsScrolled(window.scrollY > scrollThreshold)
     }
@@ -28,8 +28,9 @@ const NavbarInf = () => {
           <Image
             src="/gencreatorhub 1.png"
             alt='logo'
-            width={1000}
-            height={1000}
+            width={10000}
+            height={10000}
+            unoptimized
             className='w-auto h-8 md:h-10'
           />
         </div>
@@ -38,13 +39,13 @@ const NavbarInf = () => {
         <div className='w-1/2 md:w-1/3 pr-4 md:pr-10'>
           <ul className='font-sans flex justify-end md:justify-around font-semibold h-15 items-center gap-4'>
             <li className='hidden md:block'>
-              <a href="#beranda" className='text-white hover:text-blue-400 transition-colors'>Beranda</a>
+              <a href="#home" className='text-white hover:text-blue-400 transition-colors'>Home</a>
             </li>
             <li className='hidden md:block'>
-              <a href="#informasi" className='text-white hover:text-blue-400 transition-colors'>Informasi</a>
+              <a href="#information" className='text-white hover:text-blue-400 transition-colors'>Information</a>
             </li>
             <li className='hidden md:block'>
-              <a href="#kontak" className='text-white hover:text-blue-400 transition-colors'>Kontak</a>
+              <a href="#contact" className='text-white hover:text-blue-400 transition-colors'>Contact</a>
             </li>
             <li>
               <a href="https://wa.me/6281111018811">
@@ -80,7 +81,7 @@ const NavbarInf = () => {
       </div>
 
       {/* Mobile Menu Dropdown */}
-      <div className={`md:hidden fixed  top-15 left-0 w-full bg-black/70 backdrop-blur-md z-40 overflow-hidden transition-all duration-500 ease-in-out ${
+      <div className={`md:hidden fixed top-15 left-0 w-full bg-black/70 backdrop-blur-md z-40 overflow-hidden transition-all duration-500 ease-in-out ${
         isMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
       }`}>
         <ul className='flex flex-col items-center gap-6 py-8 font-sans font-semibold text-white'>
@@ -88,33 +89,33 @@ const NavbarInf = () => {
             isMenuOpen ? 'translate-y-0 opacity-100' : '-translate-y-4 opacity-0'
           }`} style={{ transitionDelay: '100ms' }}>
             <a 
-              href="#beranda" 
+              href="#home" 
               onClick={() => setIsMenuOpen(false)}
               className='text-lg hover:text-blue-400 transition-colors'
             >
-              Beranda
+              Home
             </a>
           </li>
           <li className={`transform transition-all duration-500 ${
             isMenuOpen ? 'translate-y-0 opacity-100' : '-translate-y-4 opacity-0'
           }`} style={{ transitionDelay: '200ms' }}>
             <a 
-              href="#informasi" 
+              href="#information" 
               onClick={() => setIsMenuOpen(false)}
               className='text-lg hover:text-blue-400 transition-colors'
             >
-              Informasi
+              Information
             </a>
           </li>
           <li className={`transform transition-all duration-500 ${
             isMenuOpen ? 'translate-y-0 opacity-100' : '-translate-y-4 opacity-0'
           }`} style={{ transitionDelay: '300ms' }}>
             <a 
-              href="#kontak" 
+              href="#contact" 
               onClick={() => setIsMenuOpen(false)}
               className='text-lg hover:text-blue-400 transition-colors'
             >
-              Kontak
+              Contact
             </a>
           </li>
         </ul>

@@ -8,6 +8,7 @@ import RAB from "@/components/RAB";
 import Sponsor from "@/components/Sponsor";
 import Team from "@/components/Team";
 import Support from "@/components/Support";
+import Demografi from "@/components/Demografi";
 export default function Home() {
   return (
     <div className="bg-[#007AFF] overflow-hidden">
@@ -19,6 +20,7 @@ export default function Home() {
         <TentangEvent/>
         <Highlight/>
         <WhyMustJoin/>
+        <Demografi/>  
         <Rundown/>
         <RAB/>
         <Sponsor/>
