@@ -12,6 +12,7 @@ import Team from "@/components/Team";
 import Support from "@/components/Support";
 import Demografi from "@/components/Demografi";
 import LoadingScreen from "@/components/loading";
+import Exposure from "@/components/Exposure";
 export default function Home() {
   const [isLoading, setIsLoading] = useState(true)
 
@@ -31,6 +32,7 @@ export default function Home() {
         <TentangEvent/>
         <Highlight/>
         <WhyMustJoin/>
+        <Exposure/>
         <Demografi/>  
         <Rundown/>
         <RAB/>

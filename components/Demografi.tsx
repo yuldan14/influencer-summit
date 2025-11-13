@@ -1,6 +1,5 @@
 "use client";
 import React, { useEffect, useRef } from "react";
-import Image from "next/image";
 import { PieChart, Pie, Cell, ResponsiveContainer } from "recharts";
 
 const Demografi = () => {
@@ -10,7 +9,7 @@ const Demografi = () => {
   ];
   const COLORS = ["#00B4D8", "#FF2E63"];
 
-  const sectionRef = useRef<HTMLDivElement | null>(null);
+  const sectionRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -36,7 +35,7 @@ const Demografi = () => {
   return (
     <div
       ref={sectionRef}
-      className="bg-[#004AAD] w-full text-white overflow-hidden"
+      className="bg-white w-full text-black overflow-hidden relative"
     >
       <style jsx>{`
         /* ============ KEYFRAMES ============ */
@@ -95,6 +94,17 @@ const Demografi = () => {
           }
         }
 
+        @keyframes rotateIn {
+          from {
+            opacity: 0;
+            transform: scale(0.5) rotate(-45deg);
+          }
+          to {
+            opacity: 0.8;
+            transform: scale(1) rotate(0deg);
+          }
+        }
+
         /* ============ DASAR (sebelum terlihat) ============ */
         .animate-on-scroll {
           opacity: 0;
@@ -141,6 +151,14 @@ const Demografi = () => {
           animation: fadeInUp 0.6s ease-out 1.1s forwards;
         }
 
+        .animate-on-scroll.animate-visible.animate-star-top {
+          animation: rotateIn 1s ease-out 0.3s forwards;
+        }
+
+        .animate-on-scroll.animate-visible.animate-star-bottom {
+          animation: rotateIn 1s ease-out 0.5s forwards;
+        }
+
         /* Hilangkan outline di PieChart (Recharts) */
         .recharts-pie-sector,
         .recharts-pie-sector:focus,
@@ -154,6 +172,19 @@ const Demografi = () => {
         }
       `}</style>
 
+      {/* Star Decorations */}
+      <img
+        src="/Star 3.png"
+        alt="Decorative Corner Graphic"
+        className="absolute -top-20 right-0 w-40 md:w-60 h-auto opacity-80 pointer-events-none animate-on-scroll animate-star-top"
+      />
+      <img
+        src="/Star 3.png"
+        alt="Decorative Corner Graphic"
+        className="absolute -bottom-30 -left-10 md:-bottom-30 md:-left-20 w-40 md:w-60 h-auto opacity-80 pointer-events-none animate-on-scroll animate-star-bottom"
+        style={{ transform: "rotate(310deg)" }}
+      />
+
       {/* Judul */}
       <div className="w-full flex justify-center pt-20 px-4 animate-on-scroll animate-title">
         <p className="text-3xl md:text-5xl font-bold text-center">
@@ -163,12 +194,9 @@ const Demografi = () => {
 
       {/* Peta Indonesia */}
       <div className="w-full flex justify-center mt-12 px-4 animate-on-scroll animate-map">
-        <Image
+        <img
           src="/indonesia.png"
           alt="indonesia"
-          width={8000}
-          height={8000}
-          unoptimized
           className="w-full max-w-[500px] md:max-w-[800px] h-auto"
         />
       </div>
@@ -212,7 +240,6 @@ const Demografi = () => {
               </div>
             </div>
           </div>
-
           {/* Kanan - Gender */}
           <div className="flex flex-col items-center justify-center gap-2 sm:gap-4 outline-0">
             {/* Laki-laki */}
@@ -236,10 +263,7 @@ const Demografi = () => {
                     dataKey="value"
                   >
                     {genderData.map((entry, index) => (
-                      <Cell
-                        key={`cell-${index}`}
-                        fill={COLORS[index]}
-                      />
+                      <Cell key={`cell-${index}`} fill={COLORS[index]} />
                     ))}
                   </Pie>
                 </PieChart>
