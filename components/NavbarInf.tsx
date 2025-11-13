@@ -50,7 +50,7 @@ const NavbarInf = () => {
             <li>
               <a href="https://wa.me/6281111018811">
                 <Image
-                  src="/Whatsapp.png"
+                  src="/WhatsApp.png"
                   alt='whatsapp'
                   width={1000}
                   height={1000}
