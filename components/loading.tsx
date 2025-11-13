@@ -18,6 +18,8 @@ export default function LoadingScreen() {
           width={180}
           height={180}
           priority
+          unoptimized
+          className='w-50 h-auto md:w-90'
         />
       </motion.div>
 
