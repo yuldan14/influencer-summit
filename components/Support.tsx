@@ -157,7 +157,7 @@ const Support = () => {
             <a href="https://drive.google.com/file/d/1vWjBhG2veZZhrHZZJ5WT3FgtdkreE4jp/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer">
-              <button className="text-[10px] md:text-base px-3 md:px-10 py-1 md:py-3 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold  rounded-lg md:rounded-full hover:shadow-lg transition-all whitespace-nowrap">
+              <button className="text-[10px] md:text-base px-3 md:px-10 py-1 md:py-3 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold  rounded-lg md:rounded-full hover:shadow-lg transition-all whitespace-nowrap h-full">
               Download Proposal
             </button>
             </a>
