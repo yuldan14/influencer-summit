@@ -1,9 +1,39 @@
 "use client";
-import React from "react";
+import React, { useEffect, useRef } from "react";
 
-const Sponsor = () => {
+const Sponsor: React.FC = () => {
+  const sectionRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    const sectionEl = sectionRef.current;
+    if (!sectionEl) return;
+
+    const observer = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          const el = entry.target as HTMLElement;
+          if (entry.isIntersecting) {
+            el.classList.add("visible");
+
+            // ✅ Hentikan pengamatan setelah animasi pertama
+            obs.unobserve(el);
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+
+    const animatedElements = sectionEl.querySelectorAll(
+      ".animate-title, .animate-diamond, .animate-gold, .animate-silver, .animate-bronze, .animate-cosponsor"
+    );
+
+    animatedElements.forEach((el) => observer.observe(el));
+    return () => observer.disconnect();
+  }, []);
+  
   return (
     <div
+      ref={sectionRef}
       className="w-screen min-h-screen bg-cover bg-center flex flex-col items-center justify-center py-20"
       style={{
         backgroundImage: "url('/bg-sponsor.png')",
@@ -12,6 +42,7 @@ const Sponsor = () => {
       }}
     >
       <style jsx>{`
+        /* Animations */
         @keyframes fadeInDown {
           from {
             opacity: 0;
@@ -67,37 +98,45 @@ const Sponsor = () => {
           }
         }
 
-        .animate-title {
-          animation: fadeInDown 0.8s ease-out forwards;
-          opacity: 0;
-        }
-
-        .animate-diamond {
-          animation: scaleIn 0.6s ease-out 0.2s forwards;
-          opacity: 0;
-        }
-
-        .animate-gold {
-          animation: scaleIn 0.6s ease-out 0.4s forwards;
-          opacity: 0;
-        }
-
-        .animate-silver {
-          animation: fadeInLeft 0.6s ease-out 0.6s forwards;
-          opacity: 0;
-        }
-
-        .animate-bronze {
-          animation: fadeInRight 0.6s ease-out 0.6s forwards;
-          opacity: 0;
-        }
-
+        /* Default: elemen tersembunyi dulu */
+        .animate-title,
+        .animate-diamond,
+        .animate-gold,
+        .animate-silver,
+        .animate-bronze,
         .animate-cosponsor {
-          animation: fadeInUp 0.6s ease-out 0.8s forwards;
           opacity: 0;
+          transform: translateY(20px);
+          transition: opacity 0.4s ease, transform 0.4s ease;
+        }
+
+        /* Saat terlihat di layar */
+        .visible.animate-title {
+          animation: fadeInDown 0.8s ease-out forwards;
+        }
+
+        .visible.animate-diamond {
+          animation: scaleIn 0.6s ease-out 0.2s forwards;
+        }
+
+        .visible.animate-gold {
+          animation: scaleIn 0.6s ease-out 0.4s forwards;
+        }
+
+        .visible.animate-silver {
+          animation: fadeInLeft 0.6s ease-out 0.6s forwards;
+        }
+
+        .visible.animate-bronze {
+          animation: fadeInRight 0.6s ease-out 0.6s forwards;
+        }
+
+        .visible.animate-cosponsor {
+          animation: fadeInUp 0.6s ease-out 0.8s forwards;
         }
       `}</style>
 
+      {/* Title */}
       <h1 className="text-white text-4xl font-bold mb-12 text-center drop-shadow-lg animate-title">
         Sponsorship Packages
       </h1>

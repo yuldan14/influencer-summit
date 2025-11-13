@@ -22,33 +22,40 @@ export default function Rundown() {
         backgroundBlendMode: "multiply",
       }}
     >
-    <motion.h2
-      initial={{ opacity: 0, y: -30 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.8 }}
-      className="text-3xl sm:text-4xl font-bold mb-10 text-center text-white drop-shadow-lg"
-    >
-      Event Schedule <br />
-      <span className="text-white">Influencer Summit 2025</span>
-    </motion.h2>
+      {/* Judul */}
+      <motion.h2
+        initial={{ opacity: 0, y: -30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.8 }}
+        className="text-3xl sm:text-4xl font-bold mb-10 text-center text-white drop-shadow-lg"
+      >
+        Event Schedule <br />
+        <span className="text-white">Influencer Summit 2025</span>
+      </motion.h2>
 
+      {/* Container Rundown */}
       <motion.div
         initial={{ opacity: 0, y: 40 }}
-        animate={{ opacity: 1, y: 0 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
         transition={{ duration: 1 }}
         className="w-full max-w-4xl bg-[#000000]/60 backdrop-blur-md border border-[#FF8C00]/50 rounded-2xl overflow-hidden shadow-xl"
       >
+        {/* Header */}
         <div className="grid grid-cols-2 text-center bg-[#FF8C00] font-semibold text-lg sm:text-xl text-white">
           <div className="py-3 border-r border-white/30">Waktu</div>
           <div className="py-3">Kegiatan</div>
         </div>
 
+        {/* Isi */}
         <div className="divide-y divide-white/20">
           {schedule.map((item, i) => (
             <motion.div
               key={i}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
               transition={{ duration: 0.4, delay: i * 0.1 }}
               className="grid grid-cols-2 text-sm sm:text-base md:text-lg text-center text-white"
             >

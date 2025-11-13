@@ -1,9 +1,40 @@
 "use client";
+import React, { useEffect, useRef } from "react";
 import { Package, Building2, Users } from "lucide-react";
 
 export default function RAB() {
+  const sectionRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    const sectionEl = sectionRef.current;
+    if (!sectionEl) return;
+
+    const observer = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const el = entry.target as HTMLElement;
+            el.classList.add("visible");
+            obs.unobserve(el); // ✅ hanya sekali per elemen
+          }
+        });
+      },
+      { threshold: 0.2 }
+    );
+
+    const animatedEls = sectionEl.querySelectorAll(
+      ".animate-title, .animate-main-card, .animate-left-card, .animate-right-card, .animate-total"
+    );
+
+    animatedEls.forEach((el) => observer.observe(el));
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <section className="min-h-screen w-full bg-linear-to-b from-white to-gray-100 flex flex-col items-center py-16 px-6">
+    <section
+      ref={sectionRef}
+      className="min-h-screen w-full bg-linear-to-b from-white to-gray-100 flex flex-col items-center py-16 px-6"
+    >
       <style jsx>{`
         @keyframes fadeInDown {
           from {
@@ -60,29 +91,34 @@ export default function RAB() {
           }
         }
 
-        .animate-title {
-          animation: fadeInDown 0.6s ease-out forwards;
-          opacity: 0;
-        }
-
-        .animate-main-card {
-          animation: fadeInUp 0.6s ease-out 0.2s forwards;
-          opacity: 0;
-        }
-
-        .animate-left-card {
-          animation: fadeInLeft 0.6s ease-out 0.4s forwards;
-          opacity: 0;
-        }
-
-        .animate-right-card {
-          animation: fadeInRight 0.6s ease-out 0.4s forwards;
-          opacity: 0;
-        }
-
+        /* Default: sembunyikan sebelum terlihat */
+        .animate-title,
+        .animate-main-card,
+        .animate-left-card,
+        .animate-right-card,
         .animate-total {
-          animation: scaleIn 0.8s ease-out 0.6s forwards;
           opacity: 0;
+        }
+
+        /* Saat elemen jadi visible */
+        .visible.animate-title {
+          animation: fadeInDown 0.6s ease-out forwards;
+        }
+
+        .visible.animate-main-card {
+          animation: fadeInUp 0.6s ease-out 0.2s forwards;
+        }
+
+        .visible.animate-left-card {
+          animation: fadeInLeft 0.6s ease-out 0.4s forwards;
+        }
+
+        .visible.animate-right-card {
+          animation: fadeInRight 0.6s ease-out 0.4s forwards;
+        }
+
+        .visible.animate-total {
+          animation: scaleIn 0.8s ease-out 0.6s forwards;
         }
       `}</style>
 
@@ -91,7 +127,6 @@ export default function RAB() {
         Budget Plan
       </h2>
 
-      {/* Bagian Atas */}
       <div className="w-full max-w-5xl flex flex-col items-center gap-8">
         {/* Biaya Material */}
         <div className="w-full bg-gray-100 shadow-md rounded-2xl p-6 border border-gray-200 animate-main-card">
@@ -102,10 +137,11 @@ export default function RAB() {
             </h3>
           </div>
 
-          {/* List Items */}
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-y-2 text-gray-700 text-sm sm:text-base">
             <span className="font-bold">Description</span>
-            <span className="font-bold text-center hidden sm:block">Quantity</span>
+            <span className="font-bold text-center hidden sm:block">
+              Quantity
+            </span>
             <span className="text-right font-bold">Total</span>
 
             <span>Stage Event</span>
@@ -149,7 +185,6 @@ export default function RAB() {
             <span className="text-right">Rp4.000.000</span>
           </div>
 
-          {/* Total */}
           <div className="flex justify-end mt-4 font-semibold text-gray-900">
             Rp 361.500.000
           </div>
@@ -210,7 +245,7 @@ export default function RAB() {
           {/* Belanja Jasa Profesi */}
           <div className="bg-gray-100 shadow-md rounded-2xl p-6 border border-gray-200 animate-right-card">
             <div className="flex items-center gap-3 mb-4">
-              <div className=" p-2 rounded-lg">
+              <div className="p-2 rounded-lg">
                 <Users size={24} className="text-black" />
               </div>
               <h3 className="text-lg font-semibold text-gray-800">
