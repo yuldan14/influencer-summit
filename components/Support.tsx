@@ -131,7 +131,7 @@ const Support = () => {
               {/* Website */}
               <div className="flex items-center gap-3 text-white">
                 <Globe className="w-6 h-6 shrink-0" />
-                <a href="gencreatorhub.com">
+                <a href="wwww.gencreatorhub.com">
                     <span className="text-sm md:text-base">gencreatorhub.com</span>
                 </a>
               </div>
