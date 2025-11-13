@@ -113,7 +113,7 @@ export default function Exposure() {
           >
             {/* ===== Suara.com ===== */}
             <motion.div
-              className="flex items-center sm:items-start text-center sm:text-left"
+              className="flex items-center sm:items-start text-left sm:text-left"
               variants={itemVariants}
             >
               <div className="w-1/2">
@@ -150,7 +150,7 @@ export default function Exposure() {
 
             {/* ===== Terkini.id ===== */}
             <motion.div
-              className="flex items-center sm:items-start text-center sm:text-left"
+              className="flex items-center sm:items-start text-left sm:text-left"
               variants={itemVariants}
             >
               <div className="w-1/2">
@@ -188,7 +188,7 @@ export default function Exposure() {
 
             {/* ===== RMOL.id ===== */}
             <motion.div
-              className="flex items-center sm:items-start text-center sm:text-left"
+              className="flex items-center sm:items-start text-left sm:text-left"
               variants={itemVariants}
             >
               <div className="w-1/2">
