@@ -168,7 +168,7 @@ const HeroInf = () => {
         {/* Tombol kiri */}
         <div className="flex flex-col sm:flex-row justify-center gap-3 w-full sm:w-auto items-center">
           <a
-            href="https://drive.google.com/file/d/1vWjBhG2veZZhrHZZJ5WT3FgtdkreE4jp/view?usp=sharing"
+            href="https://drive.google.com/file/d/1GVCQo163m-reFuEweio2FVqRAH_zKwSp/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
           >
