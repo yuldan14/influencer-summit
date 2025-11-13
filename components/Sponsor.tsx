@@ -11,13 +11,100 @@ const Sponsor = () => {
         backgroundBlendMode: "multiply",
       }}
     >
-    <h1 className="text-white text-4xl font-bold mb-12 text-center drop-shadow-lg">
-      Sponsorship Packages
-    </h1>
+      <style jsx>{`
+        @keyframes fadeInDown {
+          from {
+            opacity: 0;
+            transform: translateY(-30px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        @keyframes fadeInUp {
+          from {
+            opacity: 0;
+            transform: translateY(30px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        @keyframes fadeInLeft {
+          from {
+            opacity: 0;
+            transform: translateX(-30px);
+          }
+          to {
+            opacity: 1;
+            transform: translateX(0);
+          }
+        }
+
+        @keyframes fadeInRight {
+          from {
+            opacity: 0;
+            transform: translateX(30px);
+          }
+          to {
+            opacity: 1;
+            transform: translateX(0);
+          }
+        }
+
+        @keyframes scaleIn {
+          from {
+            opacity: 0;
+            transform: scale(0.9);
+          }
+          to {
+            opacity: 1;
+            transform: scale(1);
+          }
+        }
+
+        .animate-title {
+          animation: fadeInDown 0.8s ease-out forwards;
+          opacity: 0;
+        }
+
+        .animate-diamond {
+          animation: scaleIn 0.6s ease-out 0.2s forwards;
+          opacity: 0;
+        }
+
+        .animate-gold {
+          animation: scaleIn 0.6s ease-out 0.4s forwards;
+          opacity: 0;
+        }
+
+        .animate-silver {
+          animation: fadeInLeft 0.6s ease-out 0.6s forwards;
+          opacity: 0;
+        }
+
+        .animate-bronze {
+          animation: fadeInRight 0.6s ease-out 0.6s forwards;
+          opacity: 0;
+        }
+
+        .animate-cosponsor {
+          animation: fadeInUp 0.6s ease-out 0.8s forwards;
+          opacity: 0;
+        }
+      `}</style>
+
+      <h1 className="text-white text-4xl font-bold mb-12 text-center drop-shadow-lg animate-title">
+        Sponsorship Packages
+      </h1>
 
       <div className="flex flex-col gap-8 w-full max-w-6xl px-6">
         {/* DIAMOND */}
-        <div className="border border-cyan-400 bg-white/10 backdrop-blur-md rounded-2xl p-6 shadow-lg hover:scale-[1.02] transition-transform duration-300">
+        <div className="border border-cyan-400 bg-white/10 backdrop-blur-md rounded-2xl p-6 shadow-lg hover:scale-[1.02] transition-transform duration-300 animate-diamond">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div className="order-1 md:order-0">
               <h2 className="text-2xl font-bold text-white mb-2">DIAMOND</h2>
@@ -48,7 +135,7 @@ const Sponsor = () => {
         </div>
 
         {/* GOLD */}
-        <div className="border border-yellow-400 bg-white/10 backdrop-blur-md rounded-2xl p-6 shadow-lg hover:scale-[1.02] transition-transform duration-300">
+        <div className="border border-yellow-400 bg-white/10 backdrop-blur-md rounded-2xl p-6 shadow-lg hover:scale-[1.02] transition-transform duration-300 animate-gold">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div className="order-1 md:order-0">
               <h2 className="text-2xl font-bold text-white mb-2">GOLD</h2>
@@ -79,7 +166,7 @@ const Sponsor = () => {
         {/* SILVER & BRONZE */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {/* SILVER */}
-          <div className="border border-gray-300 bg-white/10 backdrop-blur-md rounded-2xl p-6 shadow-lg hover:scale-[1.02] transition-transform duration-300">
+          <div className="border border-gray-300 bg-white/10 backdrop-blur-md rounded-2xl p-6 shadow-lg hover:scale-[1.02] transition-transform duration-300 animate-silver">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="order-1 md:order-0">
                 <h2 className="text-2xl font-bold text-white mb-2">SILVER</h2>
@@ -107,7 +194,7 @@ const Sponsor = () => {
           </div>
 
           {/* BRONZE */}
-          <div className="border border-orange-400 bg-white/10 backdrop-blur-md rounded-2xl p-6 shadow-lg hover:scale-[1.02] transition-transform duration-300">
+          <div className="border border-orange-400 bg-white/10 backdrop-blur-md rounded-2xl p-6 shadow-lg hover:scale-[1.02] transition-transform duration-300 animate-bronze">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="order-1 md:order-0">
                 <h2 className="text-2xl font-bold text-white mb-2">BRONZE</h2>
@@ -134,7 +221,7 @@ const Sponsor = () => {
         </div>
 
         {/* CO-SPONSOR */}
-        <div className="border border-pink-500 bg-white/10 backdrop-blur-md rounded-2xl p-6 shadow-lg hover:scale-[1.02] transition-transform duration-300">
+        <div className="border border-pink-500 bg-white/10 backdrop-blur-md rounded-2xl p-6 shadow-lg hover:scale-[1.02] transition-transform duration-300 animate-cosponsor">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div className="order-1 md:order-0">
               <h2 className="text-2xl font-bold text-white mb-2">

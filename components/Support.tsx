@@ -1,3 +1,4 @@
+'use client'
 import React from 'react';
 import { Mail, Globe, Phone } from 'lucide-react';
 import Image from 'next/image';
@@ -12,22 +13,108 @@ const Support = () => {
         backgroundBlendMode: "multiply",
       }}
     >
+      <style jsx>{`
+        @keyframes fadeInDown {
+          from {
+            opacity: 0;
+            transform: translateY(-30px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        @keyframes fadeInUp {
+          from {
+            opacity: 0;
+            transform: translateY(30px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        @keyframes fadeInLeft {
+          from {
+            opacity: 0;
+            transform: translateX(-30px);
+          }
+          to {
+            opacity: 1;
+            transform: translateX(0);
+          }
+        }
+
+        @keyframes fadeInRight {
+          from {
+            opacity: 0;
+            transform: translateX(30px);
+          }
+          to {
+            opacity: 1;
+            transform: translateX(0);
+          }
+        }
+
+        @keyframes scaleIn {
+          from {
+            opacity: 0;
+            transform: scale(0.9);
+          }
+          to {
+            opacity: 1;
+            transform: scale(1);
+          }
+        }
+
+        .animate-title {
+          animation: fadeInDown 0.8s ease-out forwards;
+          opacity: 0;
+        }
+
+        .animate-subtitle {
+          animation: fadeInUp 0.6s ease-out 0.2s forwards;
+          opacity: 0;
+        }
+
+        .animate-card {
+          animation: fadeInLeft 0.8s ease-out 0.4s forwards;
+          opacity: 0;
+        }
+
+        .animate-buttons {
+          animation: fadeInRight 0.8s ease-out 0.4s forwards;
+          opacity: 0;
+        }
+
+        .animate-logo {
+          animation: scaleIn 0.6s ease-out 0.6s forwards;
+          opacity: 0;
+        }
+
+        .animate-footer {
+          animation: fadeInUp 0.6s ease-out 0.8s forwards;
+          opacity: 0;
+        }
+      `}</style>
 
       <div className="max-w-4xl w-full relative z-10">
         {/* Main Title */}
-        <h1 className="text-4xl md:text-5xl lg:text-5xl font-bold text-white text-center mb-4">
+        <h1 className="text-4xl md:text-5xl lg:text-5xl font-bold text-white text-center mb-4 animate-title">
           Dukung Gerakan Kreator Lokal
         </h1>
 
         {/* Subtitle */}
-        <p className="text-white text-center text-base md:text-lg mb-12 max-w-2xl mx-auto">
+        <p className="text-white text-center text-base md:text-lg mb-12 max-w-2xl mx-auto animate-subtitle">
           Jadilah bagian dari pertumbuhan ekonomi digital Indonesia bersama Influencer Summit 2025
         </p>
 
         {/* Contact Card and Buttons */}
         <div className="flex flex-col lg:flex-row gap-6 justify-center items-center mb-12">
           {/* Contact Card */}
-          <div className="bg-transparent rounded-3xl border-2 border-white/50 p-6 md:p-8 shrink-0">
+          <div className="bg-transparent rounded-3xl border-2 border-white/50 p-6 md:p-8 shrink-0 animate-card">
             <h2 className="text-xl font-bold text-white mb-4">
               Hubungi Sponsorship Team
             </h2>
@@ -60,7 +147,7 @@ const Support = () => {
           </div>
 
           {/* Action Buttons */}
-          <div className="flex flex-col gap-4">
+          <div className="flex flex-col gap-4 animate-buttons">
             <button className="px-10 py-3 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold rounded-full hover:shadow-lg transition-all whitespace-nowrap">
               Daftar Brand
             </button>
@@ -75,7 +162,7 @@ const Support = () => {
 
         {/* Footer Logos */}
         <div className="flex flex-col items-center gap-4">
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-4 animate-logo">
             {/* <div className="bg-white/10 backdrop-blur-sm rounded-lg px-4 py-2">
               <span className="text-white font-bold text-sm">DILO EVENT</span>
             </div>
@@ -87,11 +174,11 @@ const Support = () => {
             alt='gch'
             width={1000}
             height={1000}
-            className='w-80  md:w-100'
+            className='w-60  md:w-100'
             />
           </div>
           
-          <div className="text-center text-white/70 text-xs">
+          <div className="text-center text-white/70 text-xs animate-footer">
             <p>© 2025 <b>PT Gentra Media Utama</b>. All Rights Reserved</p>
             <p className="mt-1">Hak cipta dilindungi undang-undang</p>
           </div>

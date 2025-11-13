@@ -82,7 +82,7 @@ const Highlight = () => {
           >
             {photos.map((photo) => (
               <div key={photo.id} className="min-w-full flex flex-col items-center">
-                <div className="overflow-hidden rounded-[40px] shadow-2xl w-full max-w-[1314px] h-64 sm:h-80 md:h-[400px] lg:h-[500px]">
+                <div className="overflow-hidden rounded-[40px] shadow-2xl w-full max-w-[1314px] h-48 sm:h-80 md:h-[400px] lg:h-[500px]">
                   <Image
                     src={photo.src}
                     alt={photo.caption}

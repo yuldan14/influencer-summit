@@ -1,3 +1,4 @@
+'use client'
 import React from "react";
 import Image from "next/image";
 
@@ -12,8 +13,77 @@ const HeroInf = () => {
         backgroundBlendMode: "multiply",
       }}
     >
+      <style jsx>{`
+        @keyframes fadeInDown {
+          from {
+            opacity: 0;
+            transform: translateY(-30px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        @keyframes fadeInUp {
+          from {
+            opacity: 0;
+            transform: translateY(30px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        @keyframes fadeIn {
+          from {
+            opacity: 0;
+          }
+          to {
+            opacity: 1;
+          }
+        }
+
+        @keyframes scaleIn {
+          from {
+            opacity: 0;
+            transform: scale(0.8);
+          }
+          to {
+            opacity: 1;
+            transform: scale(1);
+          }
+        }
+
+        .animate-logo {
+          animation: fadeInDown 0.8s ease-out forwards;
+          opacity: 0;
+        }
+
+        .animate-badge-1 {
+          animation: fadeIn 0.6s ease-out 0.3s forwards;
+          opacity: 0;
+        }
+
+        .animate-badge-2 {
+          animation: fadeIn 0.6s ease-out 0.5s forwards;
+          opacity: 0;
+        }
+
+        .animate-badge-3 {
+          animation: scaleIn 0.6s ease-out 0.7s forwards;
+          opacity: 0;
+        }
+
+        .animate-buttons {
+          animation: fadeInUp 0.8s ease-out 0.9s forwards;
+          opacity: 0;
+        }
+      `}</style>
+
       {/* Logo */}
-      <div className=" flex justify-center mt-40">
+      <div className="flex justify-center mt-40 animate-logo">
         <Image
           src="/influencer.png"
           alt="influencer"
@@ -23,8 +93,9 @@ const HeroInf = () => {
           className="w-70 h-auto md:w-120"
         />
       </div>
+
       {/* pengikut */}
-      <div className="flex w-full justify-center">
+      <div className="flex w-full justify-center animate-badge-1">
         <div className="relative inline-flex  items-center justify-center rounded-full px-5 py-1 text-white font-medium">
           {/* border gradasi */}
           <div className="absolute inset-0 rounded-xl  p-1 bg-transparent border backdrop-blur-sm">
@@ -45,8 +116,9 @@ const HeroInf = () => {
           </div>
         </div>
       </div>
+
       {/* Acara */}
-      <div className="flex w-full justify-center py-2">
+      <div className="flex w-full justify-center py-2 animate-badge-2">
         <div className="relative inline-flex  items-center justify-center rounded-xl px-3 py-3 text-white font-medium">
           {/* border gradasi */}
           <div className="absolute inset-0 rounded-xl p-px bg-transparent backdrop-blur-sm border ">
@@ -79,8 +151,9 @@ const HeroInf = () => {
           </div>
         </div>
       </div>
+
       {/* Susunan */}
-      <div className="flex justify-center px-4 ">
+      <div className="flex justify-center px-4 animate-badge-3">
         {/* Border gradasi */}
         <div className="inline-flex items-center justify-center rounded-full p-px bg-linear-to-b from-white to-[#037AFE]">
           {/* Isi dengan angular linear */}
@@ -95,15 +168,16 @@ const HeroInf = () => {
           </div>
         </div>
       </div>
+
       {/* proposal */}
-      <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+      <div className="flex flex-col sm:flex-row items-center justify-center gap-3 animate-buttons">
         {/* Tombol kiri */}
         <div className="flex flex-col sm:flex-row justify-center gap-3 w-full sm:w-auto items-center">
-          <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-6 py-3 sm:px-14 sm:py-4 rounded-[15px] shadow-md transition-all duration-300 w-60 sm:w-auto cursor-">
+          <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-6 py-3 sm:px-14 sm:py-4 rounded-[15px] shadow-md transition-all duration-300 w-60 sm:w-auto cursor-pointer ">
             Download Proposal
           </button>
           <a
-            href="https://wa.me/6281111018811" // Ganti dengan nomor WhatsApp kamu
+            href="https://wa.me/6281111018811"
             target="_blank"
             rel="noopener noreferrer"
           >

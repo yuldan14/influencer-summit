@@ -1,29 +1,100 @@
 "use client";
 import { Package, Building2, Users } from "lucide-react";
-import { motion } from "framer-motion";
 
 export default function RAB() {
   return (
     <section className="min-h-screen w-full bg-linear-to-b from-white to-gray-100 flex flex-col items-center py-16 px-6">
+      <style jsx>{`
+        @keyframes fadeInDown {
+          from {
+            opacity: 0;
+            transform: translateY(-20px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        @keyframes fadeInUp {
+          from {
+            opacity: 0;
+            transform: translateY(30px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        @keyframes fadeInLeft {
+          from {
+            opacity: 0;
+            transform: translateX(-30px);
+          }
+          to {
+            opacity: 1;
+            transform: translateX(0);
+          }
+        }
+
+        @keyframes fadeInRight {
+          from {
+            opacity: 0;
+            transform: translateX(30px);
+          }
+          to {
+            opacity: 1;
+            transform: translateX(0);
+          }
+        }
+
+        @keyframes scaleIn {
+          from {
+            opacity: 0;
+            transform: scale(0.95);
+          }
+          to {
+            opacity: 1;
+            transform: scale(1);
+          }
+        }
+
+        .animate-title {
+          animation: fadeInDown 0.6s ease-out forwards;
+          opacity: 0;
+        }
+
+        .animate-main-card {
+          animation: fadeInUp 0.6s ease-out 0.2s forwards;
+          opacity: 0;
+        }
+
+        .animate-left-card {
+          animation: fadeInLeft 0.6s ease-out 0.4s forwards;
+          opacity: 0;
+        }
+
+        .animate-right-card {
+          animation: fadeInRight 0.6s ease-out 0.4s forwards;
+          opacity: 0;
+        }
+
+        .animate-total {
+          animation: scaleIn 0.8s ease-out 0.6s forwards;
+          opacity: 0;
+        }
+      `}</style>
+
       {/* Judul */}
-      <motion.h2
-        initial={{ opacity: 0, y: -20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
-        className="text-3xl sm:text-4xl font-bold mb-10 text-center text-gray-800"
-      >
+      <h2 className="text-3xl sm:text-4xl font-bold mb-10 text-center text-gray-800 animate-title">
         Budget Plan
-      </motion.h2>
+      </h2>
 
       {/* Bagian Atas */}
       <div className="w-full max-w-5xl flex flex-col items-center gap-8">
         {/* Biaya Material */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          className="w-full bg-gray-100 shadow-md rounded-2xl p-6 border border-gray-200"
-        >
+        <div className="w-full bg-gray-100 shadow-md rounded-2xl p-6 border border-gray-200 animate-main-card">
           <div className="flex items-center gap-3 mb-4">
             <Package size={28} className="text-black" />
             <h3 className="text-xl font-semibold text-gray-800">
@@ -82,17 +153,12 @@ export default function RAB() {
           <div className="flex justify-end mt-4 font-semibold text-gray-900">
             Rp 361.500.000
           </div>
-        </motion.div>
+        </div>
 
         {/* Dua Kolom */}
         <div className="w-full grid grid-cols-1 sm:grid-cols-2 gap-6">
           {/* Belanja Bahan */}
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.6 }}
-            className="bg-gray-100 shadow-md rounded-2xl p-6 border border-gray-200"
-          >
+          <div className="bg-gray-100 shadow-md rounded-2xl p-6 border border-gray-200 animate-left-card">
             <div className="flex items-center gap-3 mb-4">
               <div className="p-2 rounded-lg">
                 <Building2 size={24} className="text-black" />
@@ -139,15 +205,10 @@ export default function RAB() {
             <div className="flex justify-end mt-4 font-semibold text-gray-900">
               Rp215.000.000
             </div>
-          </motion.div>
+          </div>
 
           {/* Belanja Jasa Profesi */}
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.6 }}
-            className="bg-gray-100 shadow-md rounded-2xl p-6 border border-gray-200"
-          >
+          <div className="bg-gray-100 shadow-md rounded-2xl p-6 border border-gray-200 animate-right-card">
             <div className="flex items-center gap-3 mb-4">
               <div className=" p-2 rounded-lg">
                 <Users size={24} className="text-black" />
@@ -202,21 +263,16 @@ export default function RAB() {
             <div className="flex justify-end mt-4 font-semibold text-gray-900">
               Rp222.000.000
             </div>
-          </motion.div>
+          </div>
         </div>
 
         {/* Total Anggaran */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          className="bg-[#2F2CF2] text-white rounded-2xl px-6 py-4 shadow-lg text-center mt-6"
-        >
+        <div className="bg-[#2F2CF2] text-white rounded-2xl px-6 py-4 shadow-lg text-center mt-6 animate-total">
           <p className="text-sm sm:text-base font-medium">
             Total Anggaran Keseluruhan
           </p>
           <p className="text-2xl sm:text-3xl font-bold">Rp 799.000.000</p>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

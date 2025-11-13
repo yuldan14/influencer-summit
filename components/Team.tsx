@@ -1,3 +1,4 @@
+'use client'
 import React from "react";
 
 const Team = () => {
@@ -73,41 +74,184 @@ const Team = () => {
 
   return (
     <div className="min-h-screen bg-linear-to-br from-gray-50 to-gray-100 py-12 px-4 relative overflow-hidden">
+      <style jsx>{`
+        @keyframes fadeInDown {
+          from {
+            opacity: 0;
+            transform: translateY(-30px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        @keyframes fadeInUp {
+          from {
+            opacity: 0;
+            transform: translateY(30px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        @keyframes slideInRight {
+          from {
+            opacity: 0;
+            transform: translateX(50px);
+          }
+          to {
+            opacity: 1;
+            transform: translateX(0);
+          }
+        }
+
+        @keyframes slideInLeft {
+          from {
+            opacity: 0;
+            transform: translateX(-50px);
+          }
+          to {
+            opacity: 1;
+            transform: translateX(0);
+          }
+        }
+
+        @keyframes scaleIn {
+          from {
+            opacity: 0;
+            transform: scale(0.8);
+          }
+          to {
+            opacity: 1;
+            transform: scale(1);
+          }
+        }
+
+        @keyframes rotateIn {
+          from {
+            opacity: 0;
+            transform: rotate(-10deg) scale(0.8);
+          }
+          to {
+            opacity: 1;
+            transform: rotate(0deg) scale(1);
+          }
+        }
+
+        .animate-title {
+          animation: fadeInDown 0.8s ease-out forwards;
+          opacity: 0;
+        }
+
+        .animate-subtitle {
+          animation: fadeInUp 0.6s ease-out forwards;
+          opacity: 0;
+        }
+
+        .animate-steering-1 {
+          animation: scaleIn 0.6s ease-out 0.2s forwards;
+          opacity: 0;
+        }
+
+        .animate-steering-2 {
+          animation: scaleIn 0.6s ease-out 0.3s forwards;
+          opacity: 0;
+        }
+
+        .animate-organizing-1 {
+          animation: scaleIn 0.6s ease-out 0.4s forwards;
+          opacity: 0;
+        }
+
+        .animate-organizing-2 {
+          animation: scaleIn 0.6s ease-out 0.5s forwards;
+          opacity: 0;
+        }
+
+        .animate-organizing-3 {
+          animation: scaleIn 0.6s ease-out 0.6s forwards;
+          opacity: 0;
+        }
+
+        .animate-team-1 {
+          animation: rotateIn 0.5s ease-out 0.7s forwards;
+          opacity: 0;
+        }
+
+        .animate-team-2 {
+          animation: rotateIn 0.5s ease-out 0.8s forwards;
+          opacity: 0;
+        }
+
+        .animate-team-3 {
+          animation: rotateIn 0.5s ease-out 0.9s forwards;
+          opacity: 0;
+        }
+
+        .animate-team-4 {
+          animation: rotateIn 0.5s ease-out 1s forwards;
+          opacity: 0;
+        }
+
+        .animate-team-5 {
+          animation: rotateIn 0.5s ease-out 1.1s forwards;
+          opacity: 0;
+        }
+
+        .animate-team-6 {
+          animation: rotateIn 0.5s ease-out 1.2s forwards;
+          opacity: 0;
+        }
+
+        .animate-decor-top {
+          animation: slideInRight 1s ease-out 0.2s forwards;
+          opacity: 0;
+        }
+
+        .animate-decor-bottom {
+          animation: slideInLeft 1s ease-out 0.3s forwards;
+          opacity: 0;
+        }
+      `}</style>
+
       {/* Decorative Elements */}
-      <div className="absolute top-0 right-0 w-64 h-64">
+      <div className="absolute top-0 right-0 w-64 h-64 animate-decor-top">
         <div className="absolute top-0 right-0 w-32 h-32 bg-linear-to-br from-red-500 via-orange-500 to-yellow-500 transform rotate-45 translate-x-16 -translate-y-8"></div>
         <div className="absolute top-8 right-8 w-48 h-48 bg-linear-to-br from-purple-600 to-purple-800 transform rotate-45 rounded-3xl"></div>
       </div>
 
-      <div className="absolute bottom-0 left-0 w-32 h-32">
+      <div className="absolute bottom-0 left-0 w-32 h-32 animate-decor-bottom">
         <div className="w-full h-full bg-linear-to-tr from-orange-500 to-red-500"></div>
       </div>
 
-      <div className="absolute bottom-12 left-16 w-48 h-48 bg-linear-to-br from-purple-700 to-indigo-800 transform -rotate-12 rounded-3xl"></div>
+      <div className="absolute bottom-12 left-16 w-48 h-48 bg-linear-to-br from-purple-700 to-indigo-800 transform -rotate-12 rounded-3xl animate-decor-bottom"></div>
 
       {/* Purple Ribbon */}
       <div
-        className="absolute top-8 right-12 w-24 h-64 bg-linear-to-b from-purple-600 via-purple-700 to-purple-800 transform rotate-12 shadow-2xl"
+        className="absolute top-8 right-12 w-24 h-64 bg-linear-to-b from-purple-600 via-purple-700 to-purple-800 transform rotate-12 shadow-2xl animate-decor-top"
         style={{
           clipPath: "polygon(20% 0%, 80% 0%, 100% 100%, 50% 85%, 0% 100%)",
         }}
       ></div>
 
       <div className="max-w-6xl mx-auto relative z-10">
-        <h1 className="text-4xl md:text-5xl font-bold text-center mb-16 text-gray-800">
+        <h1 className="text-4xl md:text-5xl font-bold text-center mb-16 text-gray-800 animate-title">
           Organizing Team
         </h1>
 
         {/* Steering Committee */}
         <div className="mb-16">
-          <h2 className="text-2xl font-semibold text-center mb-8 text-gray-700">
+          <h2 className="text-2xl font-semibold text-center mb-8 text-gray-700 animate-subtitle">
             Steering Committee
           </h2>
           <div className="flex justify-center gap-6 sm:gap-8 flex-wrap">
             {steeringCommittee.map((member, index) => (
               <div
                 key={index}
-                className="relative w-32 sm:w-36 md:w-48 h-auto md:h-72"
+                className={`relative w-32 sm:w-36 md:w-48 h-auto md:h-72 animate-steering-${index + 1}`}
               >
                 <div className="rounded-3xl bg-linear-to-b from-[#FE7C12] via-[#FB222C] to-[#AC279B] p-4 sm:p-6 shadow-xl flex flex-col h-full">
                   <div className="w-full aspect-square rounded-3xl overflow-hidden mb-3 sm:mb-4 shrink-0">
@@ -136,12 +280,12 @@ const Team = () => {
 
         {/* Organizing Committee */}
         <div className="mb-16">
-          <h2 className="text-2xl font-semibold text-center mb-8 text-gray-700">
+          <h2 className="text-2xl font-semibold text-center mb-8 text-gray-700 animate-subtitle">
             Organizing Committee
           </h2>
           <div className="flex justify-center gap-8 flex-wrap">
             {organizingCommittee.map((member, index) => (
-              <div key={index} className="relative w-36 md:w-48 h-auto md:h-72">
+              <div key={index} className={`relative w-36 md:w-48 h-auto md:h-72 animate-organizing-${index + 1}`}>
             <div className="rounded-3xl bg-linear-to-b from-[#FE7C12] via-[#FB222C] to-[#AC279B] p-6 shadow-xl flex flex-col h-full">
               <div className="w-full aspect-square rounded-3xl overflow-hidden mb-4 shrink-0">
                 <img
@@ -165,7 +309,7 @@ const Team = () => {
         <div>
           <div className="flex justify-center gap-6 flex-wrap max-w-5xl mx-auto">
             {teamMembers.map((member, index) => (
-              <div key={index} className="relative w-36 md:w-48 h-auto md:h-72">
+              <div key={index} className={`relative w-36 md:w-48 h-auto md:h-72 animate-team-${index + 1}`}>
             <div className="rounded-3xl bg-linear-to-b from-[#FE7C12] via-[#FB222C] to-[#AC279B] p-4 shadow-xl flex flex-col h-full">
               <div className="w-full aspect-square rounded-3xl overflow-hidden mb-3 shrink-0">
                 <img
