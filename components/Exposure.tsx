@@ -1,7 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { Instagram } from "lucide-react";
+import { motion, easeOut } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 
 export default function Exposure() {
@@ -13,23 +12,15 @@ export default function Exposure() {
       ([entry]) => {
         if (entry.isIntersecting) {
           setIsVisible(true);
-          // Unobserve setelah terlihat agar animasi hanya sekali
           observer.unobserve(entry.target);
         }
       },
-      {
-        threshold: 0.2, // Trigger when 20% of the section is visible
-      }
+      { threshold: 0.2 }
     );
 
-    if (sectionRef.current) {
-      observer.observe(sectionRef.current);
-    }
-
+    if (sectionRef.current) observer.observe(sectionRef.current);
     return () => {
-      if (sectionRef.current) {
-        observer.unobserve(sectionRef.current);
-      }
+      if (sectionRef.current) observer.unobserve(sectionRef.current);
     };
   }, []);
 
@@ -37,9 +28,7 @@ export default function Exposure() {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
-      transition: {
-        staggerChildren: 0.3,
-      },
+      transition: { staggerChildren: 0.3 },
     },
   };
 
@@ -50,7 +39,7 @@ export default function Exposure() {
       y: 0,
       transition: {
         duration: 0.6,
-        ease: "easeOut",
+        ease: easeOut, // ✅ Fix: gunakan variabel easing, bukan string
       },
     },
   };
@@ -66,7 +55,6 @@ export default function Exposure() {
       }}
     >
       <div className="relative z-10 text-center max-w-6xl mx-auto">
-        {/* Judul */}
         <motion.h2
           className="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-2"
           initial={{ opacity: 0, y: -20 }}
@@ -75,6 +63,7 @@ export default function Exposure() {
         >
           Eksposur Nasional,
         </motion.h2>
+
         <motion.h2
           className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mb-6 sm:mb-10"
           initial={{ opacity: 0, y: -10 }}
@@ -84,7 +73,6 @@ export default function Exposure() {
           Dampak Lokal
         </motion.h2>
 
-        {/* Media Partner Title */}
         <motion.h4
           className="text-base sm:text-lg md:text-xl font-semibold mb-4 sm:mb-6"
           initial={{ opacity: 0 }}
@@ -94,15 +82,10 @@ export default function Exposure() {
           Media Partner
         </motion.h4>
 
-        {/* Kotak besar border putih transparan */}
         <motion.div
           className="relative border-white/40 rounded-2xl sm:rounded-3xl p-4 sm:p-8 md:p-10 backdrop-blur-sm bg-white/5 max-w-6xl mx-auto"
           initial={{ opacity: 0, scale: 0.95 }}
-          animate={
-            isVisible
-              ? { opacity: 1, scale: 1 }
-              : { opacity: 0, scale: 0.95 }
-          }
+          animate={isVisible ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.95 }}
           transition={{ duration: 0.8, delay: 0.5 }}
         >
           <motion.div
@@ -111,119 +94,60 @@ export default function Exposure() {
             initial="hidden"
             animate={isVisible ? "visible" : "hidden"}
           >
-            {/* ===== Suara.com ===== */}
-            <motion.div
-              className="flex items-center sm:items-start text-left sm:text-left"
-              variants={itemVariants}
-            >
-              <div className="w-1/2">
-                <img
-                  src="/suara.png"
-                  alt="suara.com"
-                  width={150}
-                  height={50}
-                  className="mb-3"
-                />
-                <p className="text-xs sm:text-sm text-gray-200 mb-4 sm:mb-6 max-w-xs">
-                  Portal berita nasional yang menyajikan berbagai topik dan
-                  memiliki jangkauan pembaca nasional.
-                </p>
-              </div>
-              <div className="w-1/2 flex flex-col items-center justify-center gap-2 text-gray-300 text-sm">
-                <div className="flex">
+            {[
+              {
+                name: "Suara.com",
+                img: "/suara.png",
+                desc: "Portal berita nasional yang menyajikan berbagai topik dan memiliki jangkauan pembaca nasional.",
+                followers: "745K+",
+              },
+              {
+                name: "Terkini.id",
+                img: "/terkini.png",
+                desc: "Portal berita yang berfokus pada informasi terbaru dengan cakupan kuat di wilayah lokal, khususnya Makassar dan Sulawesi.",
+                followers: "106K+",
+              },
+              {
+                name: "RMOL.id",
+                img: "/rmol.png",
+                desc: "Portal berita nasional yang fokus menyajikan berita dan isu terkini di panggung politik, ekonomi, hukum, dan peristiwa nasional.",
+                followers: "235K+",
+              },
+            ].map((item, idx) => (
+              <motion.div
+                key={idx}
+                className="flex items-center sm:items-start text-left"
+                variants={itemVariants}
+              >
+                <div className="w-1/2">
                   <img
-                    src="/instagram.png"
-                    alt="instagram"
-                    width={10000}
-                    height={10000}
-                    className="h-8 sm:h-10 w-auto"
+                    src={item.img}
+                    alt={item.name}
+                    width={150}
+                    height={50}
+                    className="mb-3"
                   />
-                  <p className="text-2xl sm:text-3xl md:text-4xl">745K+ </p>
+                  <p className="text-xs sm:text-sm text-gray-200 mb-4 sm:mb-6 max-w-xs">
+                    {item.desc}
+                  </p>
                 </div>
-                <div>
+                <div className="w-1/2 flex flex-col items-center justify-center gap-2 text-gray-300 text-sm">
+                  <div className="flex items-center gap-2">
+                    <img
+                      src="/instagram.png"
+                      alt="instagram"
+                      className="h-8 sm:h-10 w-auto"
+                    />
+                    <p className="text-2xl sm:text-3xl md:text-4xl">
+                      {item.followers}
+                    </p>
+                  </div>
                   <p className="font-sans font-bold text-sm sm:text-base md:text-lg">
                     Followers Instagram
                   </p>
                 </div>
-              </div>
-            </motion.div>
-
-            {/* ===== Terkini.id ===== */}
-            <motion.div
-              className="flex items-center sm:items-start text-left sm:text-left"
-              variants={itemVariants}
-            >
-              <div className="w-1/2">
-                <img
-                  src="/terkini.png"
-                  alt="terkini.id"
-                  width={150}
-                  height={50}
-                  className="mb-3"
-                />
-                <p className="text-xs sm:text-sm text-gray-200 mb-4 sm:mb-6 max-w-xs">
-                  Portal berita yang berfokus pada informasi terbaru dengan
-                  cakupan kuat di wilayah lokal, khususnya Makassar dan
-                  Sulawesi.
-                </p>
-              </div>
-              <div className="w-1/2 flex flex-col items-center justify-center gap-2 text-gray-300 text-sm">
-                <div className="flex">
-                  <img
-                    src="/instagram.png"
-                    alt="instagram"
-                    width={10000}
-                    height={10000}
-                    className="h-8 sm:h-10 w-auto"
-                  />
-                  <p className="text-2xl sm:text-3xl md:text-4xl">106K+ </p>
-                </div>
-                <div>
-                  <p className="font-sans font-bold text-sm sm:text-base md:text-lg">
-                    Followers Instagram
-                  </p>
-                </div>
-              </div>
-            </motion.div>
-
-            {/* ===== RMOL.id ===== */}
-            <motion.div
-              className="flex items-center sm:items-start text-left sm:text-left"
-              variants={itemVariants}
-            >
-              <div className="w-1/2">
-                <img
-                  src="/rmol.png"
-                  alt="rmol.id"
-                  width={150}
-                  height={50}
-                  className="mb-3"
-                />
-                <p className="text-xs sm:text-sm text-gray-200 mb-4 sm:mb-6 max-w-xs">
-                  Portal berita nasional yang fokus menyajikan berita dan isu
-                  terkini di panggung politik, ekonomi, hukum, dan peristiwa
-                  nasional. RMOL menegaskan komitmennya untuk menyajikan berita
-                  yang akurat dan anti-hoax.
-                </p>
-              </div>
-              <div className="w-1/2 flex flex-col items-center justify-center gap-2 text-gray-300 text-sm">
-                <div className="flex">
-                  <img
-                    src="/instagram.png"
-                    alt="instagram"
-                    width={10000}
-                    height={10000}
-                    className="h-8 sm:h-10 w-auto"
-                  />
-                  <p className="text-2xl sm:text-3xl md:text-4xl">235K+ </p>
-                </div>
-                <div>
-                  <p className="font-sans font-bold text-sm sm:text-base md:text-lg">
-                    Followers Instagram
-                  </p>
-                </div>
-              </div>
-            </motion.div>
+              </motion.div>
+            ))}
           </motion.div>
         </motion.div>
       </div>
