@@ -5,7 +5,7 @@ import React, { useEffect, useRef } from 'react';
 const joinReasons = [
   { iconSrc: '/pengikut-hitam.png', alt: 'Community Icon', text: 'Eksposur langsung ke komunitas kreator dan audiens digital aktif' },
   { iconSrc: '/brand.png', alt: 'Brand Icon', text: 'Kesempatan aktivitas brand yang menarik dan interaktif' },
-  { iconSrc: '/handshake.png', alt: 'Handshake Icon', text: 'Citra brand yang mendukung pemberdayaan dan pertumbuhan ekonomi kreatif' },
+  { iconSrc: '/Handshake.png', alt: 'Handshake Icon', text: 'Citra brand yang mendukung pemberdayaan dan pertumbuhan ekonomi kreatif' },
   { iconSrc: '/growth.png', alt: 'Event Icon', text: 'Event terbesar di Priangan dengan fokus pada kreator' },
   { iconSrc: '/Trophy.png', alt: 'Trophy Icon', text: 'Apresiasi GEN award untuk kreator berdampak' },
 ];
