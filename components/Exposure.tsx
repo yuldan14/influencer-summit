@@ -2,6 +2,7 @@
 
 import { motion, easeOut } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 
 export default function Exposure() {
   const [isVisible, setIsVisible] = useState(false);
@@ -72,6 +73,53 @@ export default function Exposure() {
         >
           Local Impact
         </motion.h2>
+        {/* Follower */}
+        <motion.div
+          className="grid grid-cols-[2fr_1fr_2fr] gap-0 mb-8 sm:mb-12 text-center text-white"
+          initial={{ opacity: 0, y: 20 }}
+          animate={isVisible ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+          transition={{ duration: 0.8, delay: 0.3 }}
+        >
+          {/* Kiri */}
+          <div className="flex  items-center justify-center w-full gap-4 sm:gap-10 ">
+            <div className=" w-1/2 h-full flex items-center justify-end">
+              <Image
+                src="/hadirin.png"
+                alt="KOL & Influencer"
+                width={1000}
+                height={1000}
+                unoptimized
+                className="w-50 h-auto md:w-25"
+              />
+            </div>
+            <div className="flex flex-col text-left w-1/2">
+              <p className="text-sm sm:text-lg md:text-xl font-semibold">
+                Dihadiri
+              </p>
+              <h3 className="text-lg sm:text-3xl md:text-4xl font-extrabold">
+                1000+
+              </h3>
+              <p className="text-xs sm:text-sm md:text-base text-gray-200">
+                KOL & Influencer
+              </p>
+            </div>
+          </div>
+
+          {/* Tengah */}
+          <div className="flex justify-center items-center   ">
+            <p className="text-sm sm:text-lg md:text-xl">dengan</p>
+          </div>
+
+          {/* Kanan */}
+          <div className="flex flex-col items-center justify-center gap-1 ">
+            <p className="text-sm sm:text-lg md:text-xl font-semibold">
+              Total Follower Reach
+            </p>
+            <h3 className="text-lg sm:text-3xl md:text-4xl font-extrabold">
+              50 Juta+
+            </h3>
+          </div>
+        </motion.div>
 
         <motion.h4
           className="text-base sm:text-lg md:text-xl font-semibold mb-4 sm:mb-6"
@@ -85,7 +133,9 @@ export default function Exposure() {
         <motion.div
           className="relative border-white/40 rounded-2xl sm:rounded-3xl p-4 sm:p-8 md:p-10 backdrop-blur-sm bg-white/5 max-w-6xl mx-auto"
           initial={{ opacity: 0, scale: 0.95 }}
-          animate={isVisible ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.95 }}
+          animate={
+            isVisible ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.95 }
+          }
           transition={{ duration: 0.8, delay: 0.5 }}
         >
           <motion.div
