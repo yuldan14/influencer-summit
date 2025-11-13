@@ -96,12 +96,9 @@ const HeroInf = () => {
 
       {/* pengikut */}
       <div className="flex w-full justify-center animate-badge-1">
-        <div className="relative inline-flex  items-center justify-center rounded-full px-5 py-1 text-white font-medium">
-          {/* border gradasi */}
-          <div className="absolute inset-0 rounded-xl  p-1 bg-transparent border backdrop-blur-sm">
-            <div className="w-full h-full rounded-full bg-transparent" />{" "}
-            {/* warna background halaman */}
-          </div>
+        <div className="relative inline-flex items-center justify-center rounded-full px-5 py-1 text-white font-medium">
+          {/* border + background blur */}
+          <div className="absolute inset-0 rounded-full p-px border border-white/20 bg-white/10 backdrop-blur-md"></div>
 
           {/* isi badge */}
           <div className="relative flex items-center gap-2 z-10">
@@ -119,15 +116,12 @@ const HeroInf = () => {
 
       {/* Acara */}
       <div className="flex w-full justify-center py-2 animate-badge-2">
-        <div className="relative inline-flex  items-center justify-center rounded-xl px-3 py-3 text-white font-medium">
-          {/* border gradasi */}
-          <div className="absolute inset-0 rounded-xl p-px bg-transparent backdrop-blur-sm border ">
-            <div className="w-full h-full rounded-xl bg-transpaarent" />{" "}
-            {/* warna background halaman */}
-          </div>
+        <div className="relative inline-flex items-center justify-center rounded-xl px-3 py-3 text-white font-medium">
+          {/* border + background blur */}
+          <div className="absolute inset-0 rounded-xl border border-white/20 bg-white/10 backdrop-blur-md"></div>
 
           {/* isi badge */}
-          <div className="font-sans">
+          <div className="font-sans text-sm md:text-base">
             <div className="relative flex items-center gap-2 z-10">
               <Image
                 src="/date.png"
@@ -157,20 +151,20 @@ const HeroInf = () => {
         {/* Border gradasi */}
         <div className="inline-flex items-center justify-center rounded-full p-px bg-linear-to-b from-white to-[#037AFE]">
           {/* Isi dengan angular linear */}
-          <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 rounded-full px-6 py-2 sm:px-8 sm:py-3 text-white font-medium bg-linear-to-r from-[#034A9C] via-[#FF002F] to-[#FEB704] text-sm sm:text-base">
-            <span className="mx-1 sm:mx-2">Workshop</span>
+          <div className="flex flex-wrap items-center justify-center gap-x-1 gap-y-1 rounded-full px-6 py-2 sm:px-14 sm:py-3 text-white font-medium bg-linear-to-r from-[#034A9C] via-[#FF002F] to-[#FEB704] text-[8px] sm:text-base">
+            <span className="mx-0 sm:mx-2">Workshop</span>
             <span className="text-white/80">—</span>
-            <span className="mx-1 sm:mx-2">Brand Creator Networking</span>
+            <span className="mx-0 sm:mx-2">Brand Creator Networking</span>
             <span className="text-white/80">—</span>
-            <span className="mx-1 sm:mx-2">Gen Award</span>
+            <span className="mx-0 sm:mx-2">Gen Award</span>
             <span className="text-white/80">—</span>
-            <span className="mx-1 sm:mx-2">Entertainment</span>
+            <span className="mx-0 sm:mx-2">Entertainment</span>
           </div>
         </div>
       </div>
 
       {/* proposal */}
-      <div className="flex flex-col sm:flex-row items-center justify-center gap-3 animate-buttons">
+      <div className="flex flex-col sm:flex-row items-center justify-center gap-3 animate-buttons mt-5 md:mt-0">
         {/* Tombol kiri */}
         <div className="flex flex-col sm:flex-row justify-center gap-3 w-full sm:w-auto items-center">
           <a
@@ -178,7 +172,7 @@ const HeroInf = () => {
             target="_blank"
             rel="noopener noreferrer"
           >
-            <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-6 py-3 sm:px-14 sm:py-4 rounded-[15px] shadow-md transition-all duration-300 w-60 sm:w-auto cursor-pointer ">
+            <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-6 py-3 sm:px-14 sm:py-4 rounded-[15px] shadow-md transition-all duration-300 w-80 sm:w-auto cursor-pointer text-sm md:text-base ">
               Download Proposal
             </button>
           </a>
@@ -187,18 +181,18 @@ const HeroInf = () => {
             target="_blank"
             rel="noopener noreferrer"
           >
-            <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-6 py-3 sm:px-14 sm:py-4 rounded-[15px] shadow-md transition-all duration-300 w-60 sm:w-auto cursor-pointer">
+            <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-6 py-3 sm:px-14 sm:py-4 rounded-[15px] shadow-md transition-all duration-300 w-80 sm:w-auto cursor-pointer text-sm md:text-base">
               Hubungi Kami
             </button>
           </a>
         </div>
 
         {/* Tombol kanan (vertikal) */}
-        <div className="flex sm:flex-col flex-row justify-center gap-2 w-60 sm:w-auto">
-          <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-5 py-2 sm:py-0 rounded-[10px] shadow-md transition-all duration-300 w-60 sm:w-auto">
+        <div className="flex sm:flex-col flex-row justify-center gap-2 w-80 sm:w-auto ">
+          <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-5 py-2 sm:py-0 rounded-[10px] shadow-md transition-all duration-300 w-80 sm:w-auto text-sm md:text-base">
             Daftar Brand
           </button>
-          <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-5 py-2 sm:py-0 rounded-[10px] shadow-md transition-all duration-300 w-full sm:w-auto">
+          <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-5 py-2 sm:py-0 rounded-[10px] shadow-md transition-all duration-300 w-full sm:w-auto text-sm md:text-base">
             Daftar Influencer
           </button>
         </div>

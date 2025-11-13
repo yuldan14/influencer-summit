@@ -29,7 +29,7 @@ const TentangEvent = () => {
     <div
       id="information"
       ref={sectionRef}
-      className="bg-white text-black px-4 sm:px-10 py-10 min-h-screen font-sans"
+      className="bg-white text-black px-4 sm:px-10 py-10  font-sans"
     >
       <style jsx>{`
         /* ====== Keyframes ====== */
