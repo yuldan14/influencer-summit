@@ -36,7 +36,7 @@ const Sponsor: React.FC = () => {
       ref={sectionRef}
       className="w-screen min-h-screen bg-cover bg-center flex flex-col items-center justify-center py-20"
       style={{
-        backgroundImage: "url('/bg-sponsor.png')",
+        backgroundImage: "url('/sponsor.jpg')",
         backgroundColor: "#007AFF",
         backgroundBlendMode: "multiply",
       }}
