@@ -1,4 +1,4 @@
-'use client'
+"use client";
 import React from "react";
 import Image from "next/image";
 
@@ -173,9 +173,15 @@ const HeroInf = () => {
       <div className="flex flex-col sm:flex-row items-center justify-center gap-3 animate-buttons">
         {/* Tombol kiri */}
         <div className="flex flex-col sm:flex-row justify-center gap-3 w-full sm:w-auto items-center">
-          <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-6 py-3 sm:px-14 sm:py-4 rounded-[15px] shadow-md transition-all duration-300 w-60 sm:w-auto cursor-pointer ">
-            Download Proposal
-          </button>
+          <a
+            href="https://drive.google.com/file/d/1vWjBhG2veZZhrHZZJ5WT3FgtdkreE4jp/view?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-6 py-3 sm:px-14 sm:py-4 rounded-[15px] shadow-md transition-all duration-300 w-60 sm:w-auto cursor-pointer ">
+              Download Proposal
+            </button>
+          </a>
           <a
             href="https://wa.me/6281111018811"
             target="_blank"
