@@ -1,3 +1,5 @@
+'use client'
+import { useState, useEffect } from "react";
 import NavbarInf from "@/components/NavbarInf";
 import HeroInf from "@/components/HeroInf";
 import TentangEvent from "@/components/TentangEvent";
@@ -9,7 +11,16 @@ import Sponsor from "@/components/Sponsor";
 import Team from "@/components/Team";
 import Support from "@/components/Support";
 import Demografi from "@/components/Demografi";
+import LoadingScreen from "@/components/loading";
 export default function Home() {
+  const [isLoading, setIsLoading] = useState(true)
+
+  useEffect(() => {
+    const timer = setTimeout(() => setIsLoading(false), 2000)
+    return () => clearTimeout(timer)
+  }, [])
+
+  if (isLoading) return <LoadingScreen />
   return (
     <div className="bg-[#007AFF] overflow-hidden">
       <div className="fixed top-0 z-50">
