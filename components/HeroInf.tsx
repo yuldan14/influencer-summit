@@ -172,7 +172,7 @@ const HeroInf = () => {
             target="_blank"
             rel="noopener noreferrer"
           >
-            <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-6 py-3 sm:px-14 sm:py-4 rounded-[15px] shadow-md transition-all duration-300 w-80 sm:w-auto cursor-pointer text-sm md:text-base ">
+            <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-6 py-3 sm:px-14 sm:py-4 rounded-[15px] shadow-md transition-all duration-300 w-80 sm:w-auto cursor-pointer text-[11px] md:text-base ">
               Download Proposal
             </button>
           </a>
@@ -181,7 +181,7 @@ const HeroInf = () => {
             target="_blank"
             rel="noopener noreferrer"
           >
-            <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-6 py-3 sm:px-14 sm:py-4 rounded-[15px] shadow-md transition-all duration-300 w-80 sm:w-auto cursor-pointer text-sm md:text-base">
+            <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-6 py-3 sm:px-14 sm:py-4 rounded-[15px] shadow-md transition-all duration-300 w-80 sm:w-auto cursor-pointer text-[11px] md:text-base">
               Hubungi Kami
             </button>
           </a>
@@ -189,10 +189,10 @@ const HeroInf = () => {
 
         {/* Tombol kanan (vertikal) */}
         <div className="flex sm:flex-col flex-row justify-center gap-2 w-80 sm:w-auto ">
-          <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-5 py-2 sm:py-0 rounded-[10px] shadow-md transition-all duration-300 w-80 sm:w-auto text-sm md:text-base">
+          <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-5 py-2 sm:py-0 rounded-[10px] shadow-md transition-all duration-300 w-80 sm:w-auto text-[11px] md:text-base">
             Daftar Brand
           </button>
-          <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-5 py-2 sm:py-0 rounded-[10px] shadow-md transition-all duration-300 w-full sm:w-auto text-sm md:text-base">
+          <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-5 py-2 sm:py-0 rounded-[10px] shadow-md transition-all duration-300 w-full sm:w-auto text-[11px] md:text-base">
             Daftar Influencer
           </button>
         </div>

@@ -6,7 +6,7 @@ import Image from 'next/image';
 const Support = () => {
   return (
     <div id='kontak'
-      className="w-full min-h-screen bg-cover bg-center flex flex-col items-center justify-center py-16 px-4"
+      className="w-full  bg-cover bg-center flex flex-col items-center justify-center py-16 px-4"
       style={{
         backgroundImage: "url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1920&h=1080&fit=crop')",
         backgroundColor: "#5B21B6",
@@ -102,12 +102,12 @@ const Support = () => {
 
       <div className="max-w-4xl w-full relative z-10">
         {/* Main Title */}
-        <h1 className="text-4xl md:text-5xl lg:text-5xl font-bold text-white text-center mb-4 animate-title">
+        <h1 className="text-xl md:text-5xl lg:text-5xl font-bold text-white text-center mb-4 animate-title">
           Dukung Gerakan Kreator Lokal
         </h1>
 
         {/* Subtitle */}
-        <p className="text-white text-center text-base md:text-lg mb-12 max-w-2xl mx-auto animate-subtitle">
+        <p className="text-white text-center text-sm md:text-lg mb-12 max-w-2xl mx-auto animate-subtitle">
           Jadilah bagian dari pertumbuhan ekonomi digital Indonesia bersama Influencer Summit 2025
         </p>
 
@@ -147,16 +147,20 @@ const Support = () => {
           </div>
 
           {/* Action Buttons */}
-          <div className="flex flex-col gap-4 animate-buttons">
-            <button className="px-10 py-3 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold rounded-full hover:shadow-lg transition-all whitespace-nowrap">
+          <div className="flex md:flex-col gap-1 md:gap-4 animate-buttons">
+            <button className="text-[10px] md:text-base px-3 md:px-10 py-1 md:py-3 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold  rounded-lg md:rounded-full hover:shadow-lg transition-all whitespace-nowrap">
               Daftar Brand
             </button>
-            <button className="px-10 py-3 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold rounded-full hover:shadow-lg transition-all whitespace-nowrap">
+            <button className="text-[10px] md:text-base px-3 md:px-10 py-1 md:py-3 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold  rounded-lg md:rounded-full hover:shadow-lg transition-all whitespace-nowrap">
               Daftar Influencer
             </button>
-            <button className="px-10 py-3 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold rounded-full hover:shadow-lg transition-all whitespace-nowrap">
+            <a href="https://drive.google.com/file/d/1vWjBhG2veZZhrHZZJ5WT3FgtdkreE4jp/view?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer">
+              <button className="text-[10px] md:text-base px-3 md:px-10 py-1 md:py-3 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold  rounded-lg md:rounded-full hover:shadow-lg transition-all whitespace-nowrap">
               Download Proposal
             </button>
+            </a>
           </div>
         </div>
 

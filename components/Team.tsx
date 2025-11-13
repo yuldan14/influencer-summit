@@ -1,4 +1,4 @@
-'use client'
+"use client";
 import React, { useRef, useState, useEffect } from "react";
 
 const Team = () => {
@@ -97,7 +97,10 @@ const Team = () => {
   ];
 
   return (
-    <div ref={sectionRef} className="min-h-screen bg-linear-to-br from-gray-50 to-gray-100 py-12 px-4 relative overflow-hidden">
+    <div
+      ref={sectionRef}
+      className="min-h-screen bg-linear-to-br from-gray-50 to-gray-100 py-12 px-4 relative overflow-hidden"
+    >
       <style jsx>{`
         @keyframes fadeInDown {
           from {
@@ -287,43 +290,67 @@ const Team = () => {
       `}</style>
 
       {/* Decorative Elements */}
-      <div className={`absolute top-0 right-0 w-64 h-64 animate-decor-top ${isVisible ? 'visible' : ''}`}>
+      <div
+        className={`absolute top-0 right-0 w-64 h-64 animate-decor-top ${
+          isVisible ? "visible" : ""
+        }`}
+      >
         <div className="absolute top-0 right-0 w-32 h-32 bg-linear-to-br from-red-500 via-orange-500 to-yellow-500 transform rotate-45 translate-x-16 -translate-y-8"></div>
         <div className="absolute top-8 right-8 w-48 h-48 bg-linear-to-br from-purple-600 to-purple-800 transform rotate-45 rounded-3xl"></div>
       </div>
 
-      <div className={`absolute bottom-0 left-0 w-32 h-32 animate-decor-bottom ${isVisible ? 'visible' : ''}`}>
+      <div
+        className={`absolute bottom-0 left-0 w-32 h-32 animate-decor-bottom ${
+          isVisible ? "visible" : ""
+        }`}
+      >
         <div className="w-full h-full bg-linear-to-tr from-orange-500 to-red-500"></div>
       </div>
 
-      <div className={`absolute bottom-12 left-16 w-48 h-48 bg-linear-to-br from-purple-700 to-indigo-800 transform -rotate-12 rounded-3xl animate-decor-bottom ${isVisible ? 'visible' : ''}`}></div>
+      <div
+        className={`absolute bottom-12 left-16 w-48 h-48 bg-linear-to-br from-purple-700 to-indigo-800 transform -rotate-12 rounded-3xl animate-decor-bottom ${
+          isVisible ? "visible" : ""
+        }`}
+      ></div>
 
       {/* Purple Ribbon */}
       <div
-        className={`absolute top-8 right-12 w-24 h-64 bg-linear-to-b from-purple-600 via-purple-700 to-purple-800 transform rotate-12 shadow-2xl animate-decor-top ${isVisible ? 'visible' : ''}`}
+        className={`absolute top-8 right-12 w-24 h-64 bg-linear-to-b from-purple-600 via-purple-700 to-purple-800 transform rotate-12 shadow-2xl animate-decor-top ${
+          isVisible ? "visible" : ""
+        }`}
         style={{
           clipPath: "polygon(20% 0%, 80% 0%, 100% 100%, 50% 85%, 0% 100%)",
         }}
       ></div>
 
       <div className="max-w-6xl mx-auto relative z-10">
-        <h1 className={`text-4xl md:text-5xl font-bold text-center mb-16 text-gray-800 animate-title ${isVisible ? 'visible' : ''}`}>
+        <h1
+          className={`text-4xl md:text-5xl font-bold text-center mb-16 text-gray-800 animate-title ${
+            isVisible ? "visible" : ""
+          }`}
+        >
           Organizing Team
         </h1>
 
         {/* Steering Committee */}
         <div className="mb-16">
-          <h2 className={`text-2xl font-semibold text-center mb-8 text-gray-700 animate-subtitle ${isVisible ? 'visible' : ''}`}>
+          <h2
+            className={`text-2xl font-semibold text-center mb-8 text-gray-700 animate-subtitle ${
+              isVisible ? "visible" : ""
+            }`}
+          >
             Steering Committee
           </h2>
-          <div className="flex justify-center gap-6 sm:gap-8 flex-wrap">
+          <div className="flex justify-center gap-2 sm:gap-8 flex-wrap sm:flex-nowrap">
             {steeringCommittee.map((member, index) => (
               <div
                 key={index}
-                className={`relative w-32 sm:w-36 md:w-48 h-auto md:h-72 animate-steering-${index + 1} ${isVisible ? 'visible' : ''}`}
+                className={`relative w-24 h-auto sm:w-48 sm:h-72 animate-steering-${
+                  index + 1
+                } ${isVisible ? "visible" : ""}`}
               >
-                <div className="rounded-3xl bg-linear-to-b from-[#FE7C12] via-[#FB222C] to-[#AC279B] p-4 sm:p-6 shadow-xl flex flex-col h-full">
-                  <div className="w-full aspect-square rounded-3xl overflow-hidden mb-3 sm:mb-4 shrink-0">
+                <div className="rounded-2xl sm:rounded-3xl bg-linear-to-b from-[#FE7C12] via-[#FB222C] to-[#AC279B] p-2 sm:p-6 shadow-lg sm:shadow-xl flex flex-col h-full">
+                  <div className="w-full aspect-square rounded-2xl sm:rounded-3xl overflow-hidden mb-2 sm:mb-4 shrink-0">
                     <img
                       src={member.image}
                       alt={member.name}
@@ -331,13 +358,13 @@ const Team = () => {
                     />
                   </div>
                   <div className="text-center text-white mt-auto">
-                    <h3 className="text-sm sm:text-lg font-bold mb-1">
+                    <h3 className="text-[10px] sm:text-lg font-bold mb-0.5 sm:mb-1">
                       {member.name}
                     </h3>
-                    <p className="text-xs sm:text-sm font-medium mb-0.5">
+                    <p className="text-[9px] sm:text-sm font-medium mb-0.5">
                       {member.role}
                     </p>
-                    <p className="text-[11px] sm:text-xs opacity-90">
+                    <p className="text-[8px] sm:text-xs opacity-90">
                       {member.subtitle}
                     </p>
                   </div>
@@ -349,26 +376,42 @@ const Team = () => {
 
         {/* Organizing Committee */}
         <div className="mb-16">
-          <h2 className={`text-2xl font-semibold text-center mb-8 text-gray-700 animate-subtitle ${isVisible ? 'visible' : ''}`}>
+          <h2
+            className={`text-2xl font-semibold text-center mb-8 text-gray-700 animate-subtitle ${
+              isVisible ? "visible" : ""
+            }`}
+          >
             Organizing Committee
           </h2>
-          <div className="flex justify-center gap-8 flex-wrap">
+
+          <div className="flex justify-center gap-2 sm:gap-8 flex-wrap sm:flex-nowrap">
             {organizingCommittee.map((member, index) => (
-              <div key={index} className={`relative w-36 md:w-48 h-auto md:h-72 animate-organizing-${index + 1} ${isVisible ? 'visible' : ''}`}>
-            <div className="rounded-3xl bg-linear-to-b from-[#FE7C12] via-[#FB222C] to-[#AC279B] p-6 shadow-xl flex flex-col h-full">
-              <div className="w-full aspect-square rounded-3xl overflow-hidden mb-4 shrink-0">
-                <img
-                  src={member.image}
-                  alt={member.name}
-                  className="w-full h-full object-cover"
-                />
-              </div>
-              <div className="text-center text-white mt-auto">
-                <h3 className="text-lg font-bold mb-1">{member.name}</h3>
-                <p className="text-sm font-medium mb-0.5">{member.role}</p>
-                <p className="text-xs opacity-90">{member.subtitle}</p>
-              </div>
-            </div>
+              <div
+                key={index}
+                className={`relative w-24 h-auto sm:w-48 sm:h-72 animate-organizing-${
+                  index + 1
+                } ${isVisible ? "visible" : ""}`}
+              >
+                <div className="rounded-2xl sm:rounded-3xl bg-linear-to-b from-[#FE7C12] via-[#FB222C] to-[#AC279B] p-2 sm:p-6 shadow-lg sm:shadow-xl flex flex-col h-full">
+                  <div className="w-full aspect-square rounded-2xl sm:rounded-3xl overflow-hidden mb-2 sm:mb-4 shrink-0">
+                    <img
+                      src={member.image}
+                      alt={member.name}
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div className="text-center text-white mt-auto">
+                    <h3 className="text-[10px] sm:text-lg font-bold mb-0.5 sm:mb-1">
+                      {member.name}
+                    </h3>
+                    <p className="text-[9px] sm:text-sm font-medium mb-0.5">
+                      {member.role}
+                    </p>
+                    <p className="text-[8px] sm:text-xs opacity-90">
+                      {member.subtitle}
+                    </p>
+                  </div>
+                </div>
               </div>
             ))}
           </div>
@@ -376,22 +419,31 @@ const Team = () => {
 
         {/* Team Members */}
         <div>
-          <div className="flex justify-center gap-6 flex-wrap max-w-5xl mx-auto">
+          <div className="flex justify-center gap-2 sm:gap-6 flex-wrap max-w-5xl mx-auto">
             {teamMembers.map((member, index) => (
-              <div key={index} className={`relative w-36 md:w-48 h-auto md:h-72 animate-team-${index + 1} ${isVisible ? 'visible' : ''}`}>
-            <div className="rounded-3xl bg-linear-to-b from-[#FE7C12] via-[#FB222C] to-[#AC279B] p-4 shadow-xl flex flex-col h-full">
-              <div className="w-full aspect-square rounded-3xl overflow-hidden mb-3 shrink-0">
-                <img
-                  src={member.image}
-                  alt={member.name}
-                  className="w-full h-full object-cover"
-                />
-              </div>
-              <div className="text-center text-white mt-auto">
-                <h3 className="text-sm font-bold mb-0.5">{member.name}</h3>
-                <p className="text-xs opacity-90">{member.role}</p>
-              </div>
-            </div>
+              <div
+                key={index}
+                className={`relative w-24 h-auto sm:w-48 sm:h-72 animate-team-${
+                  index + 1
+                } ${isVisible ? "visible" : ""}`}
+              >
+                <div className="rounded-2xl sm:rounded-3xl bg-linear-to-b from-[#FE7C12] via-[#FB222C] to-[#AC279B] p-2 sm:p-4 shadow-lg sm:shadow-xl flex flex-col h-full">
+                  <div className="w-full aspect-square rounded-2xl sm:rounded-3xl overflow-hidden mb-2 sm:mb-3 shrink-0">
+                    <img
+                      src={member.image}
+                      alt={member.name}
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div className="text-center text-white mt-auto">
+                    <h3 className="text-[10px] sm:text-sm font-bold mb-0.5">
+                      {member.name}
+                    </h3>
+                    <p className="text-[8px] sm:text-xs opacity-90">
+                      {member.role}
+                    </p>
+                  </div>
+                </div>
               </div>
             ))}
           </div>

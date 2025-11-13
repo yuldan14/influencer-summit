@@ -57,7 +57,7 @@ export default function Rundown() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: i * 0.1 }}
-              className="grid grid-cols-2 text-sm sm:text-base md:text-lg text-center text-white"
+              className="grid grid-cols-2 text-[11px] sm:text-base md:text-lg text-center text-white"
             >
               <div className="py-4 border-r border-white/10 font-medium text-white">
                 {item.time}

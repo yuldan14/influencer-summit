@@ -146,7 +146,7 @@ const Sponsor: React.FC = () => {
         <div className="border border-cyan-400 bg-white/10 backdrop-blur-md rounded-2xl p-6 shadow-lg hover:scale-[1.02] transition-transform duration-300 animate-diamond">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div className="order-1 md:order-0">
-              <h2 className="text-2xl font-bold text-white mb-2">DIAMOND</h2>
+              <h2 className="text-xl md:text-2xl font-bold text-white mb-2">DIAMOND</h2>
             </div>
             <div className="hidden md:block" />
             <div className="order-2 md:order-0">
@@ -155,14 +155,14 @@ const Sponsor: React.FC = () => {
               </p>
             </div>
             <div className="order-3 md:order-0 md:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-4">
-              <ul className="list-disc list-inside text-white/90 space-y-1 text-sm">
+              <ul className="list-disc list-inside text-white/90 space-y-1 text-[11px]  md:text-sm">
                 <li>Nama brand tercantum pada judul event</li>
                 <li>Logo pada seluruh media publikasi</li>
                 <li>Branding eksklusif di panggung utama</li>
                 <li>Booth premium (strategis)</li>
                 <li>1 sesi talk / speaker slot</li>
               </ul>
-              <ul className="list-disc list-inside text-white/90 space-y-1 text-sm">
+              <ul className="list-disc list-inside text-white/90 space-y-1 text-[11px]  md:text-sm">
                 <li>Mention di publikasi media</li>
                 <li>15 Endorsement KOL terhadap brand</li>
                 <li>Awarding khusus pada brand</li>
@@ -177,7 +177,7 @@ const Sponsor: React.FC = () => {
         <div className="border border-yellow-400 bg-white/10 backdrop-blur-md rounded-2xl p-6 shadow-lg hover:scale-[1.02] transition-transform duration-300 animate-gold">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div className="order-1 md:order-0">
-              <h2 className="text-2xl font-bold text-white mb-2">GOLD</h2>
+              <h2 className="text-xl md:text-2xl font-bold text-white mb-2">GOLD</h2>
             </div>
             <div className="hidden md:block" />
             <div className="order-2 md:order-0">
@@ -186,13 +186,13 @@ const Sponsor: React.FC = () => {
               </p>
             </div>
             <div className="order-3 md:order-0 md:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-4">
-              <ul className="list-disc list-inside text-white/90 space-y-1 text-sm">
+              <ul className="list-disc list-inside text-white/90 space-y-1 text-[11px]  md:text-sm">
                 <li>Logo di media publikasi</li>
                 <li>Booth strategis</li>
                 <li>Social media mention</li>
                 <li>Slide iklan brand saat jeda acara</li>
               </ul>
-              <ul className="list-disc list-inside text-white/90 space-y-1 text-sm">
+              <ul className="list-disc list-inside text-white/90 space-y-1 text-[11px]  md:text-sm">
                 <li>Akses business matching</li>
                 <li>1 slot promosi / video brand saat acara</li>
                 <li>10 Endorsement KOL terhadap brand</li>
@@ -208,7 +208,7 @@ const Sponsor: React.FC = () => {
           <div className="border border-gray-300 bg-white/10 backdrop-blur-md rounded-2xl p-6 shadow-lg hover:scale-[1.02] transition-transform duration-300 animate-silver">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="order-1 md:order-0">
-                <h2 className="text-2xl font-bold text-white mb-2">SILVER</h2>
+                <h2 className="text-xl md:text-2xl font-bold text-white mb-2">SILVER</h2>
               </div>
               <div className="hidden md:block" />
               <div className="order-2 md:order-0">
@@ -217,13 +217,13 @@ const Sponsor: React.FC = () => {
                 </p>
               </div>
               <div className="order-3 md:order-0 md:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-4">
-                <ul className="list-disc list-inside text-white/90 space-y-1 text-sm">
+                <ul className="list-disc list-inside text-white/90 space-y-1 text-[11px]  md:text-sm">
                   <li>Logo di media publikasi</li>
                   <li>Booth standard</li>
                   <li>5 Endorsement KOL terhadap brand</li>
                   <li>Social media mention</li>
                 </ul>
-                <ul className="list-disc list-inside text-white/90 space-y-1 text-sm">
+                <ul className="list-disc list-inside text-white/90 space-y-1 text-[11px]  md:text-sm">
                   <li>Slide iklan brand saat jeda acara</li>
                   <li>Akses business matching</li>
                   <li>Penyebutan oleh MC</li>
@@ -236,7 +236,7 @@ const Sponsor: React.FC = () => {
           <div className="border border-orange-400 bg-white/10 backdrop-blur-md rounded-2xl p-6 shadow-lg hover:scale-[1.02] transition-transform duration-300 animate-bronze">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="order-1 md:order-0">
-                <h2 className="text-2xl font-bold text-white mb-2">BRONZE</h2>
+                <h2 className="text-xl md:text-2xl font-bold text-white mb-2">BRONZE</h2>
               </div>
               <div className="hidden md:block" />
               <div className="order-2 md:order-0">
@@ -245,12 +245,12 @@ const Sponsor: React.FC = () => {
                 </p>
               </div>
               <div className="order-3 md:order-0 md:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-4">
-                <ul className="list-disc list-inside text-white/90 space-y-1 text-sm">
+                <ul className="list-disc list-inside text-white/90 space-y-1 text-[11px]  md:text-sm">
                   <li>Logo di media publikasi</li>
                   <li>3 Endorsement KOL terhadap brand</li>
                   <li>Sosial media mention</li>
                 </ul>
-                <ul className="list-disc list-inside text-white/90 space-y-1 text-sm">
+                <ul className="list-disc list-inside text-white/90 space-y-1 text-[11px]  md:text-sm">
                   <li>Penyebutan oleh MC</li>
                   <li>Slide iklan brand saat jeda acara</li>
                 </ul>
@@ -263,7 +263,7 @@ const Sponsor: React.FC = () => {
         <div className="border border-pink-500 bg-white/10 backdrop-blur-md rounded-2xl p-6 shadow-lg hover:scale-[1.02] transition-transform duration-300 animate-cosponsor">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div className="order-1 md:order-0">
-              <h2 className="text-2xl font-bold text-white mb-2">
+              <h2 className="text-xl md:text-2xl font-bold text-white mb-2">
                 CO - SPONSOR
               </h2>
             </div>
@@ -274,11 +274,11 @@ const Sponsor: React.FC = () => {
               </p>
             </div>
             <div className="order-3 md:order-0 md:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-4">
-              <ul className="list-disc list-inside text-white/90 space-y-1 text-sm">
+              <ul className="list-disc list-inside text-white/90 space-y-1 text-[11px]  md:text-sm">
                 <li>Logo di publikasi supporting sponsor</li>
                 <li>1 Endorsement KOL terhadap brand</li>
               </ul>
-              <ul className="list-disc list-inside text-white/90 space-y-1 text-sm">
+              <ul className="list-disc list-inside text-white/90 space-y-1 text-[11px]  md:text-sm">
                 <li>Slide iklan brand saat jeda acara</li>
                 <li>Penyebutan oleh MC</li>
               </ul>

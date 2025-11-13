@@ -6,7 +6,7 @@ const joinReasons = [
   { iconSrc: '/pengikut-hitam.png', alt: 'Community Icon', text: 'Eksposur langsung ke komunitas kreator dan audiens digital aktif' },
   { iconSrc: '/brand.png', alt: 'Brand Icon', text: 'Kesempatan aktivitas brand yang menarik dan interaktif' },
   { iconSrc: '/handshake.png', alt: 'Handshake Icon', text: 'Citra brand yang mendukung pemberdayaan dan pertumbuhan ekonomi kreatif' },
-  { iconSrc: '/growth.png', alt: 'Event Icon', text: 'Event terbesar di priangan dengan fokus pada kreator' },
+  { iconSrc: '/growth.png', alt: 'Event Icon', text: 'Event terbesar di Priangan dengan fokus pada kreator' },
   { iconSrc: '/Trophy.png', alt: 'Trophy Icon', text: 'Apresiasi GEN award untuk kreator berdampak' },
 ];
 
@@ -128,12 +128,12 @@ const WhyMustJoin = () => {
       <img
         src="/Star 3.png"
         alt="Decorative Corner Graphic"
-        className="absolute -top-20 right-0 w-60 h-auto opacity-80 hidden md:block animate-on-scroll animate-star-top"
+        className="absolute -top-20 right-0 w-40 md:w-60 h-auto opacity-80  md:block animate-on-scroll animate-star-top"
       />
       <img
         src="/Star 3.png"
         alt="Decorative Corner Graphic"
-        className="absolute -bottom-30 -left-20 w-65 h-auto rotate-310 opacity-80 hidden md:block animate-on-scroll animate-star-bottom"
+        className="absolute -bottom-30 -left-10 md:-bottom-30 md:-left-20 w-40 md:w-60 h-auto rotate-310 opacity-80  md:block animate-on-scroll animate-star-bottom"
       />
 
       <div className="relative z-10 max-w-5xl mx-auto">
@@ -143,7 +143,7 @@ const WhyMustJoin = () => {
         </h1>
 
         {/* Daftar alasan */}
-        <div className="flex flex-col gap-10">
+        <div className="flex flex-col gap-5 md:gap-10">
           {joinReasons.map((reason, index) => (
             <div
               key={index}
@@ -154,12 +154,12 @@ const WhyMustJoin = () => {
                 <img
                   src={reason.iconSrc}
                   alt={reason.alt}
-                  className="w-8 h-8 sm:w-10 sm:h-10 object-contain"
+                  className="w-5 h-5 sm:w-10 sm:h-10 object-contain"
                 />
               </div>
 
               {/* Teks */}
-              <p className="text-sm sm:text-xl font-medium max-w-xl">
+              <p className="text-[11px] sm:text-xl font-medium max-w-xl">
                 {reason.text}
               </p>
             </div>

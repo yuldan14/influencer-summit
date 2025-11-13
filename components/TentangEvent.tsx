@@ -10,11 +10,11 @@ const TentangEvent = () => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add("animate-visible");
-            observer.unobserve(entry.target); // animasi hanya sekali
+            observer.unobserve(entry.target);
           }
         });
       },
-      { threshold: 0.2 } // muncul saat 20% elemen terlihat
+      { threshold: 0.2 }
     );
 
     if (sectionRef.current) {
@@ -29,10 +29,9 @@ const TentangEvent = () => {
     <div
       id="information"
       ref={sectionRef}
-      className="bg-white text-black px-4 sm:px-10 py-10  font-sans"
+      className="bg-white text-black px-4 sm:px-10 py-10 font-sans"
     >
       <style jsx>{`
-        /* ====== Keyframes ====== */
         @keyframes fadeInLeft {
           from {
             opacity: 0;
@@ -43,7 +42,6 @@ const TentangEvent = () => {
             transform: translateX(0);
           }
         }
-
         @keyframes fadeInRight {
           from {
             opacity: 0;
@@ -54,7 +52,6 @@ const TentangEvent = () => {
             transform: translateX(0);
           }
         }
-
         @keyframes fadeInUp {
           from {
             opacity: 0;
@@ -65,7 +62,6 @@ const TentangEvent = () => {
             transform: translateY(0);
           }
         }
-
         @keyframes scaleIn {
           from {
             opacity: 0;
@@ -77,12 +73,10 @@ const TentangEvent = () => {
           }
         }
 
-        /* ====== Animasi dasar (belum aktif) ====== */
         .animate-on-scroll {
           opacity: 0;
         }
 
-        /* ====== Aktif saat terlihat ====== */
         .animate-on-scroll.animate-visible.animate-text-left {
           animation: fadeInLeft 0.8s ease-out forwards;
         }
@@ -112,23 +106,25 @@ const TentangEvent = () => {
       {/* ========================================================== */}
       {/* 1. BAGIAN TENTANG EVENT */}
       {/* ========================================================== */}
-      <div className="flex flex-col-reverse md:flex-row items-center justify-between gap-8 mb-10">
-        <div className="w-full md:w-1/2 flex flex-col items-center md:items-start gap-3 animate-on-scroll animate-text-left">
-          <h1 className="font-bold text-[20px] md:text-[50px] mt-2 md:mt-10">
+      <div className="flex flex-row items-center justify-between gap-4 md:gap-8 mb-10 w-full">
+        {/* TEKS */}
+        <div className="w-1/2 flex flex-col items-start gap-2 animate-on-scroll animate-text-left">
+          <h1 className="font-bold text-[14px] sm:text-[18px] md:text-[50px] mt-2 md:mt-10 leading-tight">
             About Event
           </h1>
-          <p className="text-[14px] md:text-[18px]">
+          <p className="text-[11px] sm:text-[14px] md:text-[18px] leading-relaxed">
             Influencer Summit merupakan event yang mempertemukan para influencer,
             brand, media, dan pelaku industri digital untuk berjejaring, berbagi
             wawasan, dan membangun kolaborasi strategis.
           </p>
         </div>
 
-        <div className="w-full md:w-1/2 flex justify-center md:justify-end animate-on-scroll animate-img-right">
+        {/* GAMBAR */}
+        <div className="w-1/2 flex justify-center md:justify-end animate-on-scroll animate-img-right">
           <img
             src="/m.png"
             alt="Event Logo"
-            className="max-w-[150px] sm:max-w-xs md:max-w-sm lg:max-w-md h-auto"
+            className="max-w-[90px] sm:max-w-[120px] md:max-w-sm lg:max-w-md h-auto"
           />
         </div>
       </div>
@@ -137,14 +133,15 @@ const TentangEvent = () => {
       {/* 2. BAGIAN TUJUAN & MANFAAT */}
       {/* ========================================================== */}
       <div className="mt-10">
-        <h1 className="font-bold text-[20px] md:text-[50px] mb-6 text-center md:text-left animate-on-scroll animate-title">
+        <h1 className="font-bold text-[14px] sm:text-[18px] md:text-[50px] mb-6 text-left md:text-left animate-on-scroll animate-title leading-tight">
           Goals and Benefits
         </h1>
 
-        <div className="grid grid-cols-2 gap-4 text-[14px] md:text-[18px]">
+        {/* Selalu 2 kolom di semua ukuran layar */}
+        <div className="grid grid-cols-2 gap-x-4 gap-y-3 md:gap-4 text-[11px] sm:text-[14px] md:text-[18px] leading-relaxed">
           <div className="animate-on-scroll animate-point-1">
             <div className="flex">
-              <span className="mr-1 md:mr-2 text-gray-800">•</span>
+              <span className="mr-2 text-gray-800">•</span>
               <p>
                 Memberdayakan kreator agar memiliki kapasitas, wawasan, dan
                 mindset pertumbuhan dalam industri digital.
@@ -154,7 +151,7 @@ const TentangEvent = () => {
 
           <div className="animate-on-scroll animate-point-2">
             <div className="flex">
-              <span className="mr-1 md:mr-2 text-gray-800">•</span>
+              <span className="mr-2 text-gray-800">•</span>
               <p>
                 Membuka peluang aktivasi dan eksposur brand di komunitas kreatif
                 digital.
@@ -164,7 +161,7 @@ const TentangEvent = () => {
 
           <div className="animate-on-scroll animate-point-3">
             <div className="flex">
-              <span className="mr-1 md:mr-2 text-gray-800">•</span>
+              <span className="mr-2 text-gray-800">•</span>
               <p>
                 Mendorong kolaborasi antara kreator, brand, dan komunitas untuk
                 menciptakan dampak sosial dan ekonomi yang positif.
@@ -174,7 +171,7 @@ const TentangEvent = () => {
 
           <div className="animate-on-scroll animate-point-4">
             <div className="flex">
-              <span className="mr-1 md:mr-2 text-gray-800">•</span>
+              <span className="mr-2 text-gray-800">•</span>
               <p>
                 Membangun ekonomi kreatif yang berkelanjutan melalui kegiatan
                 edukasi, networking, dan apresiasi.

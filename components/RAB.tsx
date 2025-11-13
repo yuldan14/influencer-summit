@@ -137,7 +137,7 @@ export default function RAB() {
             </h3>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-y-2 text-gray-700 text-sm sm:text-base">
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-y-2 text-gray-700 text-[11px] sm:text-base">
             <span className="font-bold">Description</span>
             <span className="font-bold text-center hidden sm:block">
               Quantity
@@ -203,7 +203,7 @@ export default function RAB() {
               </h3>
             </div>
 
-            <div className="grid grid-cols-3 gap-y-1 text-gray-700 text-sm sm:text-base">
+            <div className="grid grid-cols-3 gap-y-1 text-gray-700 text-[11px] sm:text-base">
               <span className="font-semibold">Description</span>
               <span className="font-semibold text-center">Quantity</span>
               <span className="font-semibold text-right">Total</span>
@@ -253,7 +253,7 @@ export default function RAB() {
               </h3>
             </div>
 
-            <div className="grid grid-cols-3 gap-y-1 text-gray-700 text-sm sm:text-base">
+            <div className="grid grid-cols-3 gap-y-1 text-gray-700 text-[11px] sm:text-base">
               <span className="font-semibold">Description</span>
               <span className="font-semibold text-center">Quantity</span>
               <span className="font-semibold text-right">Total</span>
@@ -302,11 +302,11 @@ export default function RAB() {
         </div>
 
         {/* Total Anggaran */}
-        <div className="bg-[#2F2CF2] text-white rounded-2xl px-6 py-4 shadow-lg text-center mt-6 animate-total">
-          <p className="text-sm sm:text-base font-medium">
+        <div className="bg-[#2F2CF2] text-white rounded-2xl px-10 py-4 shadow-lg text-center mt-6 animate-total">
+          <p className="text-[11px] sm:text-base font-medium">
             Total Anggaran Keseluruhan
           </p>
-          <p className="text-2xl sm:text-3xl font-bold">Rp 799.000.000</p>
+          <p className="text-xl sm:text-3xl font-bold">Rp 799.000.000</p>
         </div>
       </div>
     </section>
