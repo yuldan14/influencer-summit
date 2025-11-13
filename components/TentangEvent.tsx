@@ -124,7 +124,7 @@ const TentangEvent = () => {
           <img
             src="/m.png"
             alt="Event Logo"
-            className="max-w-[90px] sm:max-w-[120px] md:max-w-sm lg:max-w-md h-auto"
+            className="max-w-[150px] sm:max-w-[120px] md:max-w-sm lg:max-w-md h-auto drop-shadow-[0_4px_6px_rgba(0,0,0,0.9)] "
           />
         </div>
       </div>
