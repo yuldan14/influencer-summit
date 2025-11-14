@@ -213,7 +213,7 @@ export default function Exposure() {
                     height={50}
                     className="mb-3"
                   />
-                  <p className="text-xs sm:text-sm text-gray-200 mb-4 sm:mb-6 max-w-xs">
+                  <p className="text-[9px] sm:text-sm text-gray-200 mb-4 sm:mb-6 max-w-xs">
                     {item.desc}
                   </p>
                 </div>

@@ -35,6 +35,7 @@ export default function RAB() {
       ref={sectionRef}
       className="font-sans w-full bg-linear-to-b from-white to-gray-100 flex flex-col items-center py-4 md:py-16 px-6"
     >
+      
       <style jsx>{`
         @keyframes fadeInDown {
           from {
@@ -121,7 +122,18 @@ export default function RAB() {
           animation: scaleIn 0.8s ease-out 0.6s forwards;
         }
       `}</style>
-
+      {/* Star Decorations */}
+      <img
+        src="/Star 3.png"
+        alt="Decorative Corner Graphic"
+        className="absolute -top-20 right-0 w-40 md:w-60 h-auto opacity-80 pointer-events-none animate-on-scroll animate-star-top"
+      />
+      <img
+        src="/Star 3.png"
+        alt="Decorative Corner Graphic"
+        className="absolute -bottom-32 -left-16 md:-bottom-30 md:-left-20 w-40 md:w-60 h-auto opacity-80 pointer-events-none animate-on-scroll animate-star-bottom"
+        style={{ transform: "rotate(150deg)" }}
+      />
       {/* Judul */}
       <h2 className="text-xl sm:text-4xl font-bold mb-5 sm:mb-10 text-center text-gray-800 animate-title">
         Budget Plan

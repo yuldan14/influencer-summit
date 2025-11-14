@@ -112,7 +112,7 @@ const TentangEvent = () => {
           <h1 className="font-bold text-[14px] sm:text-[18px] md:text-[50px] mt-2 md:mt-10 leading-tight">
             About Event
           </h1>
-          <p className="text-[11px] sm:text-[14px] md:text-[18px] leading-relaxed">
+          <p className="text-[9px] sm:text-[14px] md:text-[18px] leading-relaxed">
             Influencer Summit merupakan event yang mempertemukan para influencer,
             brand, media, dan pelaku industri digital untuk berjejaring, berbagi
             wawasan, dan membangun kolaborasi strategis.
@@ -138,10 +138,10 @@ const TentangEvent = () => {
         </h1>
 
         {/* Selalu 2 kolom di semua ukuran layar */}
-        <div className="grid grid-cols-2 gap-x-4 gap-y-3 md:gap-4 text-[11px] sm:text-[14px] md:text-[18px] leading-relaxed">
+        <div className="grid grid-cols-2 gap-x-4 gap-y-3 md:gap-4 text-[9px] sm:text-[14px] md:text-[18px] leading-relaxed">
           <div className="animate-on-scroll animate-point-1">
             <div className="flex">
-              <span className="mr-2 text-gray-800">•</span>
+              <span className="mr-1 sm:mr-2 text-gray-800">•</span>
               <p>
                 Memberdayakan kreator agar memiliki kapasitas, wawasan, dan
                 mindset pertumbuhan dalam industri digital.
@@ -151,7 +151,7 @@ const TentangEvent = () => {
 
           <div className="animate-on-scroll animate-point-2">
             <div className="flex">
-              <span className="mr-2 text-gray-800">•</span>
+              <span className="mr-1 sm:mr-2 text-gray-800">•</span>
               <p>
                 Membuka peluang aktivasi dan eksposur brand di komunitas kreatif
                 digital.
@@ -161,7 +161,7 @@ const TentangEvent = () => {
 
           <div className="animate-on-scroll animate-point-3">
             <div className="flex">
-              <span className="mr-2 text-gray-800">•</span>
+              <span className="mr-1 sm:mr-2 text-gray-800">•</span>
               <p>
                 Mendorong kolaborasi antara kreator, brand, dan komunitas untuk
                 menciptakan dampak sosial dan ekonomi yang positif.
@@ -171,7 +171,7 @@ const TentangEvent = () => {
 
           <div className="animate-on-scroll animate-point-4">
             <div className="flex">
-              <span className="mr-2 text-gray-800">•</span>
+              <span className="mr-1 sm:mr-2 text-gray-800">•</span>
               <p>
                 Membangun ekonomi kreatif yang berkelanjutan melalui kegiatan
                 edukasi, networking, dan apresiasi.

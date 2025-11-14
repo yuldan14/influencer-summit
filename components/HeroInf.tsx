@@ -109,7 +109,7 @@ const HeroInf = () => {
               height={100}
               className="w-4 h-4"
             />
-            <span>1000+ Influencer & KOL</span>
+            <span className="text-sm sm:text-lg">1000+ Influencer & KOL</span>
           </div>
         </div>
       </div>
@@ -130,7 +130,7 @@ const HeroInf = () => {
                 height={100}
                 className="w-4 h-4"
               />
-              <span>Rabu, 17 Desember 2025</span>
+              <span className="text-sm sm:text-lg">Rabu, 17 Desember 2025</span>
             </div>
             <div className="relative flex items-center gap-2 z-10">
               <Image
@@ -140,7 +140,7 @@ const HeroInf = () => {
                 height={100}
                 className="w-4 h-4"
               />
-              <span>Graha Asia, Kota Tasikmalaya</span>
+              <span className="text-sm sm:text-lg">Graha Asia, Kota Tasikmalaya</span>
             </div>
           </div>
         </div>
