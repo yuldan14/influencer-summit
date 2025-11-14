@@ -6,7 +6,7 @@ const HeroInf = () => {
   return (
     <div
       id="home"
-      className="w-screen font-sans min-h-screen sm:py-16 py-30 bg-cover bg-center overflow-hidden -mt-15 flex-col flex gap-4 "
+      className="w-screen font-sans sm:py-16 py-30 bg-cover bg-center overflow-hidden -mt-15 flex-col flex gap-2 sm:gap-4 "
       style={{
         backgroundImage: "url('/bg-influencer.png')",
         backgroundColor: "#007AFF",
@@ -83,14 +83,14 @@ const HeroInf = () => {
       `}</style>
 
       {/* Logo */}
-      <div className="flex justify-center mt-40 animate-logo">
+      <div className="flex justify-center mt-10 sm:mt-40 animate-logo">
         <Image
           src="/influencer.png"
           alt="influencer"
           unoptimized
           width={10000}
           height={10000}
-          className="w-70 h-auto md:w-120"
+          className="w-50 h-auto md:w-120"
         />
       </div>
 
@@ -115,7 +115,7 @@ const HeroInf = () => {
       </div>
 
       {/* Acara */}
-      <div className="flex w-full justify-center py-2 animate-badge-2">
+      <div className="flex w-full justify-center py-0 sm:py-2 animate-badge-2">
         <div className="relative inline-flex items-center justify-center rounded-xl px-3 py-3 text-white font-medium">
           {/* border + background blur */}
           <div className="absolute inset-0 rounded-xl border border-white/20 bg-white/10 backdrop-blur-md"></div>
@@ -164,15 +164,15 @@ const HeroInf = () => {
       </div>
 
       {/* proposal */}
-      <div className="flex flex-col sm:flex-row items-center justify-center gap-3 animate-buttons mt-5 md:mt-0">
+      <div className="flex  flex-row  items-center justify-center gap-1 animate-buttons mt-5 md:mt-0">
         {/* Tombol kiri */}
-        <div className="flex flex-col sm:flex-row justify-center gap-3 w-full sm:w-auto items-center">
+        <div className="flex flex-row sm:flex-row justify-center gap-2 w-full sm:w-auto items-center">
           <a
             href="https://drive.google.com/file/d/1GVCQo163m-reFuEweio2FVqRAH_zKwSp/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-6 py-3 sm:px-14 sm:py-4 rounded-[15px] shadow-md transition-all duration-300 w-80 sm:w-auto cursor-pointer text-[11px] md:text-base ">
+            <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-1 py-2 sm:px-14 sm:py-4 rounded-[15px] shadow-md transition-all duration-300 w-30 sm:w-auto cursor-pointer text-[10px] md:text-base ">
               Download Proposal
             </button>
           </a>
@@ -181,18 +181,18 @@ const HeroInf = () => {
             target="_blank"
             rel="noopener noreferrer"
           >
-            <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-6 py-3 sm:px-14 sm:py-4 rounded-[15px] shadow-md transition-all duration-300 w-80 sm:w-auto cursor-pointer text-[11px] md:text-base">
+            <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-1 py-2 sm:px-14 sm:py-4 rounded-[15px] shadow-md transition-all duration-300 w-30 sm:w-auto cursor-pointer text-[10px] md:text-base">
               Hubungi Kami
             </button>
           </a>
         </div>
 
         {/* Tombol kanan (vertikal) */}
-        <div className="flex sm:flex-col flex-row justify-center gap-2 w-80 sm:w-auto ">
-          <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-5 py-2 sm:py-0 rounded-[10px] shadow-md transition-all duration-300 w-80 sm:w-auto text-[11px] md:text-base">
+        <div className="flex flex-col  justify-center  gap-2   items-center w-50 sm:w-auto ">
+          <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-2 sm:px-5 py-1 sm:py-0 rounded-[10px] shadow-md transition-all duration-300 w-30  sm:w-50   text-[8px] md:text-base">
             Daftar Brand
           </button>
-          <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-5 py-2 sm:py-0 rounded-[10px] shadow-md transition-all duration-300 w-full sm:w-auto text-[11px] md:text-base">
+          <button className="bg-[#FF8C00] hover:bg-[#ff9f1a] text-white font-semibold px-2 sm:px-5 py-1 sm:py-0 rounded-[10px] shadow-md transition-all duration-300 w-30 sm:w-50  text-[8px] md:text-base">
             Daftar Influencer
           </button>
         </div>
