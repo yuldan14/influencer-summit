@@ -15,7 +15,7 @@ export default function Rundown() {
 
   return (
     <div
-      className="w-screen min-h-screen bg-cover bg-center overflow-hidden flex flex-col items-center z-1 justify-center px-6 py-16"
+      className="w-screen bg-cover bg-center overflow-hidden flex flex-col items-center z-1 justify-center px-6 sm:py-16 py-10"
       style={{
         backgroundImage: "url('/bg-rd.png')",
         backgroundColor: "#007AFF",
@@ -28,7 +28,7 @@ export default function Rundown() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.8 }}
-        className="text-3xl sm:text-4xl font-bold mb-10 text-center text-white drop-shadow-lg"
+        className="text-xl sm:text-4xl font-bold mb-10 text-center text-white drop-shadow-lg"
       >
         Event Schedule <br />
         <span className="text-white">Influencer Summit 2025</span>

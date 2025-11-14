@@ -37,7 +37,7 @@ const WhyMustJoin = () => {
   return (
     <div
       ref={sectionRef}
-      className="bg-white text-black py-16 px-4 md:px-10 relative overflow-hidden"
+      className="bg-white text-black py-10 sm:py-16 px-4 md:px-10 relative overflow-hidden"
     >
       <style jsx>{`
         /* ============ KEYFRAMES ============ */
@@ -138,7 +138,7 @@ const WhyMustJoin = () => {
 
       <div className="relative z-10 max-w-5xl mx-auto">
         {/* Judul */}
-        <h1 className="text-3xl sm:text-4xl font-bold text-center mb-12 animate-on-scroll animate-title">
+        <h1 className="text-xl sm:text-4xl font-bold text-center mb-12 animate-on-scroll animate-title">
           Why You Should Join?
         </h1>
 
@@ -159,7 +159,7 @@ const WhyMustJoin = () => {
               </div>
 
               {/* Teks */}
-              <p className="text-[11px] sm:text-xl font-medium max-w-xl">
+              <p className="text-[8px] sm:text-xl font-medium max-w-xl">
                 {reason.text}
               </p>
             </div>

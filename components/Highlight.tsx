@@ -44,14 +44,14 @@ const Highlight = () => {
 
   return (
     <div
-      className="w-screen py-16 px-4 bg-cover bg-center flex flex-col items-center relative pb-20 sm:pb-32"
+      className="w-screen sm:py-16 py-10  px-4 bg-cover bg-center flex flex-col items-center relative pb-20 sm:pb-32"
       style={{
         backgroundImage: "url('/highlight.png')",
         backgroundColor: "#007AFF",
         backgroundBlendMode: "multiply",
       }}
     >
-      <h1 className="text-white text-4xl font-bold mb-10 z-10">Highlight Event</h1>
+      <h1 className="text-white text-xl font-bold mb-10 z-10">Highlight Event</h1>
 
       <div className="relative w-full flex items-center justify-center">
         {/* Panah kiri - sembunyikan di mobile */}
@@ -93,7 +93,7 @@ const Highlight = () => {
                 </div>
 
                 <div className="mt-6 md:mt-8 w-full text-center">
-                  <p className="text-white text-2xl sm:text-3xl font-bold px-4">
+                  <p className="text-white text-xl sm:text-3xl font-bold px-4">
                     {photo.caption}
                   </p>
                 </div>

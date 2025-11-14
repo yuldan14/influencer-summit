@@ -6,7 +6,7 @@ const HeroInf = () => {
   return (
     <div
       id="home"
-      className="w-screen h-187 bg-cover bg-center overflow-hidden -mt-15 flex-col flex gap-4 "
+      className="w-screen min-h-screen sm:py-16 py-30 bg-cover bg-center overflow-hidden -mt-15 flex-col flex gap-4 "
       style={{
         backgroundImage: "url('/bg-influencer.png')",
         backgroundColor: "#007AFF",
