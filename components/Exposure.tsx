@@ -224,7 +224,7 @@ export default function Exposure() {
                       alt="instagram"
                       className="h-8 sm:h-10 w-auto"
                     />
-                    <p className="text-2xl sm:text-3xl md:text-4xl">
+                    <p className="text-2xl font-bold sm:text-3xl md:text-4xl">
                       {item.followers}K+
                     </p>
                   </div>
