@@ -6,7 +6,7 @@ const HeroInf = () => {
   return (
     <div
       id="home"
-      className="w-screen font-sans sm:py-16 py-30 bg-cover bg-center overflow-hidden -mt-15 flex-col flex gap-2 sm:gap-4 "
+      className="w-screen font-sans sm:py-16 pt-30 pb-10 bg-cover bg-center overflow-hidden -mt-15 flex-col flex gap-2 sm:gap-4 "
       style={{
         backgroundImage: "url('/bg-influencer.png')",
         backgroundColor: "#007AFF",
@@ -95,8 +95,8 @@ const HeroInf = () => {
       </div>
 
       {/* pengikut */}
-      <div className="flex w-full justify-center animate-badge-1">
-        <div className="relative inline-flex items-center justify-center rounded-full px-5 py-1 text-white font-medium">
+      <div className="flex w-full justify-center animate-badge-1 ">
+        <div className="relative inline-flex items-center justify-center rounded-full px-5 py-1 text-white font-medium mt-20 sm:mt-0">
           {/* border + background blur */}
           <div className="absolute inset-0 rounded-full p-px border border-white/20 bg-white/10 backdrop-blur-md"></div>
 
