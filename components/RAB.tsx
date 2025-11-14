@@ -33,7 +33,7 @@ export default function RAB() {
   return (
     <section
       ref={sectionRef}
-      className=" w-full bg-linear-to-b from-white to-gray-100 flex flex-col items-center py-4 md:py-16 px-6"
+      className="font-sans w-full bg-linear-to-b from-white to-gray-100 flex flex-col items-center py-4 md:py-16 px-6"
     >
       <style jsx>{`
         @keyframes fadeInDown {
@@ -123,13 +123,13 @@ export default function RAB() {
       `}</style>
 
       {/* Judul */}
-      <h2 className="text-xl sm:text-4xl font-bold mb-10 text-center text-gray-800 animate-title">
+      <h2 className="text-xl sm:text-4xl font-bold mb-5 sm:mb-10 text-center text-gray-800 animate-title">
         Budget Plan
       </h2>
 
       <div className="w-full max-w-5xl flex flex-col items-center gap-4 sm:gap-8">
         {/* Biaya Material */}
-        <div className="w-full bg-gray-100 shadow-md rounded-2xl p-6 border border-gray-200 animate-main-card">
+        <div className="w-full bg-gray-100 shadow-md rounded-2xl p-2 sm:p-6 border border-gray-200 animate-main-card">
           <div className="flex items-center gap-3 mb-4">
             <Package  className="text-black w-3 md:w-12" />
             <h3 className="text-xl font-semibold text-gray-800 text-[8px]  md:text-lg">
@@ -137,7 +137,7 @@ export default function RAB() {
             </h3>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-y-2 text-gray-700 text-[5px] sm:text-base">
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-y-2 text-gray-700 text-[8px] sm:text-base">
             <span className="font-bold">Description</span>
             <span className="font-bold text-center hidden sm:block">
               Quantity
@@ -193,7 +193,7 @@ export default function RAB() {
         {/* Dua Kolom */}
         <div className="w-full grid grid-cols-2 sm:grid-cols-2 gap-6">
           {/* Belanja Bahan */}
-          <div className="bg-gray-100 shadow-md h-full md:h-full rounded-2xl p-6 border border-gray-200 animate-left-card">
+          <div className="bg-gray-100 shadow-md h-full md:h-full rounded-2xl p-1 sm:p-6 border border-gray-200 animate-left-card">
             <div className="flex items-center gap-1 md:gap-3 mb-4">
               <div className=" p-0 md:p-2 rounded-lg">
                 <Building2 className="text-black w-3 md:w-12" />
@@ -243,7 +243,7 @@ export default function RAB() {
           </div>
 
           {/* Belanja Jasa Profesi */}
-          <div className="bg-gray-100 shadow-md rounded-2xl p-6 border border-gray-200 animate-right-card">
+          <div className="bg-gray-100 shadow-md rounded-2xl p-1 sm:p-6 border border-gray-200 animate-right-card">
             <div className="flex items-center gap-1 md:gap-3 mb-4">
               <div className="p-0 md:p-2 rounded-lg">
                 <Users  className="text-black w-3 md:w-12" />
@@ -306,7 +306,7 @@ export default function RAB() {
           <p className="text-[10px] sm:text-base font-medium">
             Total Anggaran Keseluruhan
           </p>
-          <p className="text-md sm:text-3xl font-bold">Rp 799.000.000</p>
+          <p className="text-sm  sm:text-3xl font-bold">Rp 799.000.000</p>
         </div>
       </div>
     </section>

@@ -37,7 +37,7 @@ const WhyMustJoin = () => {
   return (
     <div
       ref={sectionRef}
-      className="bg-white text-black py-10 sm:py-16 px-4 md:px-10 relative overflow-hidden"
+      className="font-sans bg-white text-black py-10 sm:py-16 px-4 md:px-10 relative overflow-hidden"
     >
       <style jsx>{`
         /* ============ KEYFRAMES ============ */
@@ -138,19 +138,19 @@ const WhyMustJoin = () => {
 
       <div className="relative z-10 max-w-5xl mx-auto">
         {/* Judul */}
-        <h1 className="text-xl sm:text-4xl font-bold text-center mb-12 animate-on-scroll animate-title">
+        <h1 className="text-xl sm:text-4xl font-bold text-center mb-6 sm:mb-12 animate-on-scroll animate-title">
           Why You Should Join?
         </h1>
 
         {/* Daftar alasan */}
-        <div className="flex flex-col gap-5 md:gap-10">
+        <div className="flex flex-col gap-3 md:gap-10">
           {joinReasons.map((reason, index) => (
             <div
               key={index}
-              className={`flex items-start gap-4 sm:gap-6 animate-on-scroll animate-item-${index + 1}`}
+              className={`flex  h-5 sm:h-auto  items-start gap-4 sm:gap-6 animate-on-scroll animate-item-${index + 1}`}
             >
               {/* Ikon */}
-              <div className="shrink-0 pt-1">
+              <div className="shrink-0 ">
                 <img
                   src={reason.iconSrc}
                   alt={reason.alt}
@@ -159,9 +159,9 @@ const WhyMustJoin = () => {
               </div>
 
               {/* Teks */}
-              <p className="text-[8px] sm:text-xl font-medium max-w-xl">
+              <div className="text-[8px] sm:text-xl font-medium max-w-xl  flex items-center h-full">
                 {reason.text}
-              </p>
+              </div>
             </div>
           ))}
         </div>

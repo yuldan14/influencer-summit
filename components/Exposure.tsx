@@ -93,7 +93,7 @@ export default function Exposure() {
     >
       <div className="relative z-10 text-center max-w-6xl mx-auto">
         <motion.h2
-          className="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-2"
+          className="text-xl sm:text-3xl md:text-4xl font-extrabold mb-2"
           initial={{ opacity: 0, y: -20 }}
           animate={isVisible ? { opacity: 1, y: 0 } : { opacity: 0, y: -20 }}
           transition={{ duration: 0.6 }}
@@ -102,7 +102,7 @@ export default function Exposure() {
         </motion.h2>
 
         <motion.h2
-          className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mb-6 sm:mb-10"
+          className="text-xl sm:text-3xl md:text-4xl font-extrabold text-white mb-6 sm:mb-10"
           initial={{ opacity: 0, y: -10 }}
           animate={isVisible ? { opacity: 1, y: 0 } : { opacity: 0, y: -10 }}
           transition={{ duration: 0.8, delay: 0.2 }}

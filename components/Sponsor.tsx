@@ -34,7 +34,7 @@ const Sponsor: React.FC = () => {
   return (
     <div
       ref={sectionRef}
-      className="w-screen min-h-screen bg-cover bg-center flex flex-col items-center justify-center py-20"
+      className="font-sans w-screen  bg-cover bg-center flex flex-col items-center justify-center py-10 sm:py-20"
       style={{
         backgroundImage: "url('/sponsor.jpg')",
         backgroundColor: "#007AFF",
@@ -141,7 +141,7 @@ const Sponsor: React.FC = () => {
         Sponsorship Packages
       </h1>
 
-      <div className="flex flex-col gap-8 w-full max-w-6xl px-6">
+      <div className="flex flex-col gap-4 sm:gap-8 w-full max-w-6xl px-6">
         {/* DIAMOND */}
         <div className="border border-cyan-400 bg-white/10 backdrop-blur-md rounded-2xl p-6 shadow-lg hover:scale-[1.02] transition-transform duration-300 animate-diamond">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-1 sm:gap-4">
@@ -203,7 +203,7 @@ const Sponsor: React.FC = () => {
         </div>
 
         {/* SILVER & BRONZE */}
-        <div className="grid grid-cols-2 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-2 md:grid-cols-2 gap-4 sm:gap-8">
           {/* SILVER */}
           <div className="border border-gray-300 bg-white/10 backdrop-blur-md rounded-2xl p-6 shadow-lg hover:scale-[1.02] transition-transform duration-300 animate-silver">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-1 sm:gap-4">

@@ -20,7 +20,7 @@ const NavbarInf = () => {
 
   return (
     <>
-      <div className={`w-screen pr-5 md:pr-0 h-15 flex sticky top-0 z-50 transition-all duration-300 ${
+      <div className={`font-sans w-screen pr-5 md:pr-0 h-15 flex sticky top-0 z-50 transition-all duration-300 ${
         isScrolled ? 'bg-black/70 backdrop-blur-md' : 'bg-transparent'
       }`}>
         {/* logo */}

@@ -44,7 +44,7 @@ const Highlight = () => {
 
   return (
     <div
-      className="w-screen sm:py-16 py-10  px-4 bg-cover bg-center flex flex-col items-center relative pb-20 sm:pb-32"
+      className="w-screen font-sans sm:py-16 py-10  px-4 bg-cover bg-center flex flex-col items-center relative pb-20 sm:pb-32"
       style={{
         backgroundImage: "url('/highlight.png')",
         backgroundColor: "#007AFF",

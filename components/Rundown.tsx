@@ -15,7 +15,7 @@ export default function Rundown() {
 
   return (
     <div
-      className="w-screen bg-cover bg-center overflow-hidden flex flex-col items-center z-1 justify-center px-6 sm:py-16 py-10"
+      className="font-sans w-screen bg-cover bg-center overflow-hidden flex flex-col items-center z-1 justify-center px-6 sm:py-16 py-8"
       style={{
         backgroundImage: "url('/bg-rd.png')",
         backgroundColor: "#007AFF",
@@ -28,7 +28,7 @@ export default function Rundown() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.8 }}
-        className="text-xl sm:text-4xl font-bold mb-10 text-center text-white drop-shadow-lg"
+        className="text-xl sm:text-4xl font-bold mb-5 sm:mb-10 text-center text-white drop-shadow-lg"
       >
         Event Schedule <br />
         <span className="text-white">Influencer Summit 2025</span>
@@ -43,13 +43,13 @@ export default function Rundown() {
         className="w-full max-w-4xl bg-[#000000]/60 backdrop-blur-md border border-[#FF8C00]/50 rounded-2xl overflow-hidden shadow-xl"
       >
         {/* Header */}
-        <div className="grid grid-cols-2 text-center bg-[#FF8C00] font-semibold text-lg sm:text-xl text-white">
-          <div className="py-3 border-r border-white/30">Waktu</div>
-          <div className="py-3">Kegiatan</div>
+        <div className="grid grid-cols-2 text-center bg-[#FF8C00] font-semibold text-sm sm:text-xl text-white">
+          <div className="py-1 sm:py-3 border-r border-white/30">Waktu</div>
+          <div className="py-1 sm:py-3">Kegiatan</div>
         </div>
 
         {/* Isi */}
-        <div className="divide-y divide-white/20">
+        <div className="divide-y font-sans divide-white/20">
           {schedule.map((item, i) => (
             <motion.div
               key={i}
@@ -59,10 +59,10 @@ export default function Rundown() {
               transition={{ duration: 0.4, delay: i * 0.1 }}
               className="grid grid-cols-2 text-[11px] sm:text-base md:text-lg text-center text-white"
             >
-              <div className="py-4 border-r border-white/10 font-medium text-white">
+              <div className="py-2 sm:py-4 border-r border-white/10 font-medium text-white">
                 {item.time}
               </div>
-              <div className="py-4 px-3">{item.activity}</div>
+              <div className="font-sans py-2 sm:py-4 px-3">{item.activity}</div>
             </motion.div>
           ))}
         </div>

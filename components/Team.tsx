@@ -99,7 +99,7 @@ const Team = () => {
   return (
     <div
       ref={sectionRef}
-      className="min-h-screen bg-linear-to-br from-gray-50 to-gray-100 py-12 px-4 relative overflow-hidden"
+      className="min-h-screen bg-linear-to-br from-gray-50 to-gray-100 py-6 sm:py-12 px-4 relative overflow-hidden"
     >
       <style jsx>{`
         @keyframes fadeInDown {
@@ -325,7 +325,7 @@ const Team = () => {
 
       <div className="max-w-6xl mx-auto relative z-10">
         <h1
-          className={`text-4xl md:text-5xl font-bold text-center mb-16 text-gray-800 animate-title ${
+          className={`text-xl md:text-5xl font-bold text-center mb-8 sm:mb-16 text-gray-800 animate-title ${
             isVisible ? "visible" : ""
           }`}
         >
@@ -333,9 +333,9 @@ const Team = () => {
         </h1>
 
         {/* Steering Committee */}
-        <div className="mb-16">
+        <div className="mb-8 sm:mb-16">
           <h2
-            className={`text-2xl font-semibold text-center mb-8 text-gray-700 animate-subtitle ${
+            className={`text-lg font-semibold text-center mb-8 text-gray-700 animate-subtitle ${
               isVisible ? "visible" : ""
             }`}
           >
@@ -377,7 +377,7 @@ const Team = () => {
         {/* Organizing Committee */}
         <div className="mb-16">
           <h2
-            className={`text-2xl font-semibold text-center mb-8 text-gray-700 animate-subtitle ${
+            className={`text-lg font-semibold text-center mb-4 sm:mb-8 text-gray-700 animate-subtitle ${
               isVisible ? "visible" : ""
             }`}
           >

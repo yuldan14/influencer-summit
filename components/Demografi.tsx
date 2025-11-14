@@ -35,7 +35,7 @@ const Demografi = () => {
   return (
     <div
       ref={sectionRef}
-      className="bg-white w-full text-black overflow-hidden relative"
+      className="bg-white w-full font-sans text-black overflow-hidden relative"
     >
       <style jsx>{`
         /* ============ KEYFRAMES ============ */
@@ -186,8 +186,8 @@ const Demografi = () => {
       />
 
       {/* Judul */}
-      <div className="w-full flex justify-center pt-20 px-4 animate-on-scroll animate-title">
-        <p className="text-3xl md:text-5xl font-bold text-center">
+      <div className="w-full flex justify-center pt-10 sm:pt-20 px-4 animate-on-scroll animate-title">
+        <p className="text-xl md:text-5xl font-bold text-center">
           User Demographic of GCH Ecosystem
         </p>
       </div>

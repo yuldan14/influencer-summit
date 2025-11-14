@@ -6,7 +6,7 @@ import Image from 'next/image';
 const Support = () => {
   return (
     <div id='contact'
-      className="w-full  bg-cover bg-center flex flex-col items-center justify-center py-16 px-4"
+      className="w-full  bg-cover bg-center flex flex-col items-center justify-center py-8 sm:py-16 px-4"
       style={{
         backgroundImage: "url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1920&h=1080&fit=crop')",
         backgroundColor: "#5B21B6",
@@ -107,12 +107,12 @@ const Support = () => {
         </h1>
 
         {/* Subtitle */}
-        <p className="text-white text-center text-sm md:text-lg mb-12 max-w-2xl mx-auto animate-subtitle">
+        <p className="text-white text-center text-sm md:text-lg mb-6 sm:mb-12 max-w-2xl mx-auto animate-subtitle">
           Jadilah bagian dari pertumbuhan ekonomi digital Indonesia bersama Influencer Summit 2025
         </p>
 
         {/* Contact Card and Buttons */}
-        <div className="flex flex-col lg:flex-row gap-6 justify-center items-center mb-12">
+        <div className="flex flex-col lg:flex-row gap-6 justify-center items-center mb-6 sm:mb-12">
           {/* Contact Card */}
           <div className="bg-transparent rounded-3xl border-2 border-white/50 p-6 md:p-8 shrink-0 animate-card">
             <h2 className="text-xl font-bold text-white mb-4">
