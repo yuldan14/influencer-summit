@@ -1,5 +1,5 @@
-'use client'
-import { useState, useEffect } from "react";
+"use client";
+import { useState, useEffect, useRef } from "react";
 import NavbarInf from "@/components/NavbarInf";
 import HeroInf from "@/components/HeroInf";
 import TentangEvent from "@/components/TentangEvent";
@@ -13,33 +13,40 @@ import Support from "@/components/Support";
 import Demografi from "@/components/Demografi";
 import LoadingScreen from "@/components/loading";
 import Exposure from "@/components/Exposure";
-export default function Home() {
-  const [isLoading, setIsLoading] = useState(true)
+
+export default function Page() {
+  const [isLoading, setIsLoading] = useState(true);
+  const heroRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const timer = setTimeout(() => setIsLoading(false), 2000)
-    return () => clearTimeout(timer)
-  }, [])
+    const timer = setTimeout(() => setIsLoading(false), 2000);
+    return () => clearTimeout(timer);
+  }, []);
 
-  if (isLoading) return <LoadingScreen />
+  if (isLoading) return <LoadingScreen />;
+
   return (
     <div className="bg-[#007AFF] overflow-hidden">
-      <div className="fixed top-0 z-50">
-        <NavbarInf/>
+      {/* Navbar Fixed */}
+      <div className="fixed top-0 z-50 w-full">
+        <NavbarInf heroRef={heroRef} />
       </div>
-      <div>
-        <HeroInf/>
-        <TentangEvent/>
-        <Highlight/>
-        <WhyMustJoin/>
-        <Exposure/>
-        <Demografi/>  
-        <Rundown/>
-        <RAB/>
-        <Sponsor/>
-        <Team/>
-        <Support/>
+
+      {/* HERO Section with ref */}
+      <div ref={heroRef}>
+        <HeroInf />
       </div>
+
+      <TentangEvent />
+      <Highlight />
+      <WhyMustJoin />
+      <Exposure />
+      <Demografi />
+      <Rundown />
+      <RAB />
+      <Sponsor />
+      <Team />
+      <Support />
     </div>
   );
 }

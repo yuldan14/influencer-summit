@@ -115,7 +115,7 @@ const Support = () => {
         <div className="flex flex-col lg:flex-row gap-6 justify-center items-center mb-6 sm:mb-12">
           {/* Contact Card */}
           <div className="bg-transparent rounded-3xl border-2 border-white/50 p-6 md:p-8 shrink-0 animate-card">
-            <h2 className="text-xl font-bold text-white mb-4">
+            <h2 className="text-xl font-bold text-white mb-4 text-center">
               Hubungi Kami
             </h2>
 
