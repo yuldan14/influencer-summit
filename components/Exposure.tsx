@@ -217,7 +217,7 @@ export default function Exposure() {
                     {item.desc}
                   </p>
                 </div>
-                <div className="w-1/2 flex flex-col items-center justify-center gap-2 text-gray-300 text-sm">
+                <div className="w-1/2 flex  h-full flex-col items-center justify-start gap-2 text-gray-300 text-sm">
                   <div className="flex items-center gap-2">
                     <img
                       src="/instagram.png"
