@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 
 // Custom hook untuk animasi counter
-const useCounter = (end: number, isVisible: boolean, duration: number = 1.5) => {
+const useCounter = (end: number, isVisible: boolean, duration: number = 3) => {
   const [count, setCount] = useState(0);
 
   useEffect(() => {
