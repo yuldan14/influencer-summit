@@ -375,7 +375,7 @@ const Team = () => {
         </div>
 
         {/* Organizing Committee */}
-        <div className="mb-16">
+        <div className="mb-8 sm:mb-16">
           <h2
             className={`text-lg sm:text-2xl font-semibold text-center mb-4 sm:mb-8 text-gray-700 animate-subtitle ${
               isVisible ? "visible" : ""
