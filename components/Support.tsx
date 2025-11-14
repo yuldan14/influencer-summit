@@ -5,7 +5,7 @@ import Image from 'next/image';
 
 const Support = () => {
   return (
-    <div id='kontak'
+    <div id='contact'
       className="w-full  bg-cover bg-center flex flex-col items-center justify-center py-16 px-4"
       style={{
         backgroundImage: "url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1920&h=1080&fit=crop')",

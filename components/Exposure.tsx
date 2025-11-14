@@ -4,9 +4,45 @@ import { motion, easeOut } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 
+// Custom hook untuk animasi counter
+const useCounter = (end: number, isVisible: boolean, duration: number = 1.5) => {
+  const [count, setCount] = useState(0);
+
+  useEffect(() => {
+    if (!isVisible) return;
+
+    let startTime: number;
+    let animationFrame: number;
+
+    const animate = (currentTime: number) => {
+      if (!startTime) startTime = currentTime;
+      const progress = (currentTime - startTime) / (duration * 1000);
+
+      if (progress < 1) {
+        setCount(Math.floor(end * progress));
+        animationFrame = requestAnimationFrame(animate);
+      } else {
+        setCount(end);
+      }
+    };
+
+    animationFrame = requestAnimationFrame(animate);
+    return () => cancelAnimationFrame(animationFrame);
+  }, [end, isVisible, duration]);
+
+  return count;
+};
+
 export default function Exposure() {
   const [isVisible, setIsVisible] = useState(false);
   const sectionRef = useRef<HTMLDivElement>(null);
+
+  // Animasi counter untuk setiap angka
+  const attendeesCount = useCounter(1000, isVisible);
+  const followerCount = useCounter(50, isVisible);
+  const suaraCount = useCounter(745, isVisible);
+  const terkiniCount = useCounter(106, isVisible);
+  const rmolCount = useCounter(235, isVisible);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -40,7 +76,7 @@ export default function Exposure() {
       y: 0,
       transition: {
         duration: 0.6,
-        ease: easeOut, // ✅ Fix: gunakan variabel easing, bukan string
+        ease: easeOut,
       },
     },
   };
@@ -97,7 +133,7 @@ export default function Exposure() {
                 Dihadiri
               </p>
               <h3 className="text-lg sm:text-3xl md:text-4xl font-extrabold">
-                1000+
+                {attendeesCount.toLocaleString('id-ID')}+
               </h3>
               <p className="text-xs sm:text-sm md:text-base text-gray-200">
                 KOL & Influencer
@@ -116,7 +152,7 @@ export default function Exposure() {
               Total Follower Reach
             </p>
             <h3 className="text-lg sm:text-3xl md:text-4xl font-extrabold">
-              50 Juta+
+              {followerCount} Juta+
             </h3>
           </div>
         </motion.div>
@@ -149,19 +185,19 @@ export default function Exposure() {
                 name: "Suara.com",
                 img: "/suara.png",
                 desc: "Portal berita nasional yang menyajikan berbagai topik dan memiliki jangkauan pembaca nasional.",
-                followers: "745K+",
+                followers: suaraCount,
               },
               {
                 name: "Terkini.id",
                 img: "/terkini.png",
                 desc: "Portal berita yang berfokus pada informasi terbaru dengan cakupan kuat di wilayah lokal, khususnya Makassar dan Sulawesi.",
-                followers: "106K+",
+                followers: terkiniCount,
               },
               {
                 name: "RMOL.id",
                 img: "/rmol.png",
                 desc: "Portal berita nasional yang fokus menyajikan berita dan isu terkini di panggung politik, ekonomi, hukum, dan peristiwa nasional.",
-                followers: "235K+",
+                followers: rmolCount,
               },
             ].map((item, idx) => (
               <motion.div
@@ -189,7 +225,7 @@ export default function Exposure() {
                       className="h-8 sm:h-10 w-auto"
                     />
                     <p className="text-2xl sm:text-3xl md:text-4xl">
-                      {item.followers}
+                      {item.followers}K+
                     </p>
                   </div>
                   <p className="font-sans font-bold text-sm sm:text-base md:text-lg">
