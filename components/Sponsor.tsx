@@ -262,16 +262,37 @@ const Sponsor: React.FC = () => {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-1 sm:gap-4">
               <div className="order-3 md:order-0 md:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-0 sm:gap-4">
-                <ul className="list-disc list-inside text-white/90 space-y-1 text-[12px]  md:text-sm">
-                  <li>Logo brand pada media publikasi</li>
-                  <li>Booth standard</li>
-                  <li>Endorsement KOL untuk brand</li>
-                  <li>Social media mention</li>
+                <ul className="list-none list-inside text-white/90 space-y-1 text-[12px]  md:text-sm">
+                  <li>
+                    <span className="text-green-400 shrink-0">✓</span>
+                    <span>Logo brand pada media publikasi</span>
+                  </li>
+                  <li>
+                    <span className="text-green-400 shrink-0">✓</span>
+                    <span>Booth standard</span>
+                  </li>
+                  <li>
+                    <span className="text-green-400 shrink-0">✓</span>
+                    <span>Endorsement KOL untuk brand</span>
+                  </li>
+                  <li>
+                    <span className="text-green-400 shrink-0">✓</span>
+                    <span>Social media mention</span>
+                  </li>
                 </ul>
-                <ul className="list-disc list-inside text-white/90 space-y-1 text-[12px]  md:text-sm">
-                  <li>Penyerangan slide iklan saat jeda acara</li>
-                  <li>Akses business matching</li>
-                  <li>Penyebutan brand oleh MC</li>
+                <ul className="listnonec list-inside text-white/90 space-y-1 text-[12px]  md:text-sm">
+                  <li>
+                    <span className="text-green-400 shrink-0">✓</span>
+                    <span>Penyerangan slide iklan saat jeda acara</span>
+                  </li>
+                  <li>
+                    <span className="text-green-400 shrink-0">✓</span>
+                    <span>Akses business matching</span>
+                  </li>
+                  <li>
+                    <span className="text-green-400 shrink-0">✓</span>
+                    <span>Penyebutan brand oleh MC</span>
+                  </li>
                 </ul>
               </div>
             </div>
@@ -326,7 +347,7 @@ const Sponsor: React.FC = () => {
                 CUSTOMIZE
               </h2>
             </div>
-            
+
             <div className="order-3 md:order-0 md:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-0 sm:gap-4">
               <ul className="list-none text-white/90 space-y-1 text-[12px]  md:text-sm">
                 <li className="flex items-start gap-2">
