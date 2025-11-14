@@ -239,7 +239,7 @@ export default function RAB() {
             </div>
 
             <div className="flex text-[8px] sm:text-base justify-end mt-4 font-semibold text-gray-900">
-              Rp215.000.000
+              Rp215.500.000
             </div>
           </div>
 
