@@ -150,7 +150,7 @@ const Sponsor: React.FC = () => {
             </div>
             <div className="hidden md:block" />
             <div className="order-2 md:order-0">
-              <p className="text-md md:text-xl font-bold text-white sm:mb-2 mb-0">
+              <p className="text-sm md:text-xl font-bold text-white sm:mb-2 mb-0">
                 Rp 70.000.000+
               </p>
             </div>
@@ -181,7 +181,7 @@ const Sponsor: React.FC = () => {
             </div>
             <div className="hidden md:block" />
             <div className="order-2 md:order-0">
-              <p className="text-md md:text-xl font-bold text-white sm:mb-2 mb-0">
+              <p className="text-sm md:text-xl font-bold text-white sm:mb-2 mb-0">
                 Rp 30.000.000+
               </p>
             </div>
@@ -212,7 +212,7 @@ const Sponsor: React.FC = () => {
               </div>
               <div className="hidden md:block" />
               <div className="order-2 md:order-0">
-                <p className="text-md font-bold text-gray-300 mb-2">
+                <p className="text-sm md:text-xl font-bold text-gray-300 mb-2">
                   Rp 15.000.000+
                 </p>
               </div>
@@ -240,7 +240,7 @@ const Sponsor: React.FC = () => {
               </div>
               <div className="hidden md:block" />
               <div className="order-2 md:order-0">
-                <p className="text-md md:text-xl font-bold text-white sm:mb-2 mb-0">
+                <p className="text-sm md:text-xl font-bold text-white sm:mb-2 mb-0">
                   Rp 5.000.000+
                 </p>
               </div>
@@ -269,7 +269,7 @@ const Sponsor: React.FC = () => {
             </div>
             <div className="hidden md:block" />
             <div className="order-2 md:order-0">
-              <p className="text-md md:text-xl font-bold text-white sm:mb-2 mb-0">
+              <p className="text-sm md:text-xl font-bold text-white sm:mb-2 mb-0">
                 Rp 3.000.000+
               </p>
             </div>
