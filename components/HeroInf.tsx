@@ -130,7 +130,7 @@ const HeroInf = () => {
                 height={100}
                 className="w-4 h-4"
               />
-              <span className="text-sm sm:text-lg">Rabu, 17 Desember 2025</span>
+              <span className="text-sm sm:text-lg">Sabtu, 20 Desember 2025</span>
             </div>
             <div className="relative flex items-center gap-2 z-10">
               <Image
